@@ -288,6 +288,16 @@
         "/Users/nessimhigson/CLAUDE/projects/iaah-library"
       ],
       "port": 4240
+    },
+    {
+      "_comment": "IAAH living site studies (lives in ~/CLAUDE/projects/iaah-living-site, not in this repo).",
+      "name": "iaah-studies",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "/Users/nessimhigson/CLAUDE/projects/iaah-living-site/tools/serve.py",
+        "4317"
+      ],
+      "port": 4317
     }
   ]
 }
