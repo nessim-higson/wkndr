@@ -298,6 +298,18 @@
         "4317"
       ],
       "port": 4317
+    },
+    {
+      "_comment": "IAAH living site studies, reachable from a phone on the same Wi-Fi or over Tailscale (binds every interface; the work is gated, so stop it when done).",
+      "name": "iaah-studies-phone",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "HOST=0.0.0.0",
+        "python3",
+        "/Users/nessimhigson/CLAUDE/projects/iaah-living-site/tools/serve.py",
+        "4318"
+      ],
+      "port": 4318
     }
   ]
 }
