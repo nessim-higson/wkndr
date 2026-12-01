@@ -206,6 +206,21 @@
       "port": 4253
     },
     {
+      "_comment": "Artifact: a page of the things a person defines themselves by (lives in ~/CLAUDE/projects/prototypes/artifact, not in this repo). /field/ is the first study.",
+      "name": "artifact",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4254",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/Users/nessimhigson/CLAUDE/projects/prototypes/artifact"
+      ],
+      "port": 4254
+    },
+    {
       "name": "moms-library-lab",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
