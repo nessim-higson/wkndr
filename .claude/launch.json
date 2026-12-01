@@ -325,6 +325,17 @@
         "4318"
       ],
       "port": 4318
+    },
+    {
+      "_comment": "Arena taste test (Pick your side), local stand-in for the lab with the API faked in memory.",
+      "name": "arena-taste-test",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-I",
+        "/Users/nessimhigson/CLAUDE/projects/prototypes/arena-taste-test/tools/serve.py",
+        "4249"
+      ],
+      "port": 4249
     }
   ]
 }
