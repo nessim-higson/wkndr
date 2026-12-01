@@ -206,7 +206,7 @@
       "port": 4253
     },
     {
-      "_comment": "Artifact: a page of the things a person defines themselves by (lives in ~/CLAUDE/projects/prototypes/artifact, not in this repo). /field/ is the first study.",
+      "_comment": "Artifact: a page of the things a person defines themselves by (lives in ~/CLAUDE/projects/prototypes/artifact, not in this repo). /v1/ is the frozen first study; 2.0 is built in v2/.",
       "name": "artifact",
       "runtimeExecutable": "python3",
       "runtimeArgs": [
