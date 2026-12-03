@@ -336,6 +336,32 @@
         "4249"
       ],
       "port": 4249
+    },
+    {
+      "_comment": "Staged Lab copy of a library page, served as static files to check before deploy.sh.",
+      "name": "library-mom-lab",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4392",
+        "--directory",
+        "/Users/nessimhigson/Code/moms-library/_ask/lab"
+      ],
+      "port": 4392
+    },
+    {
+      "_comment": "Staged Lab copy of a library page, served as static files to check before deploy.sh.",
+      "name": "library-nh-lab",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4393",
+        "--directory",
+        "/Users/nessimhigson/CLAUDE/projects/iaah-library/_kit/lab"
+      ],
+      "port": 4393
     }
   ]
 }
