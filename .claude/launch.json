@@ -362,6 +362,20 @@
         "/Users/nessimhigson/CLAUDE/projects/iaah-library/_kit/lab"
       ],
       "port": 4393
+    },
+    {
+      "name": "thelo-board",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "4261",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/Users/nessimhigson/Code/library-kit/docs/thelo-brand"
+      ],
+      "port": 4261
     }
   ]
 }
