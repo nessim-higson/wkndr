@@ -1,55 +1,60 @@
 {
   "city": "amsterdam",
   "label": "Amsterdam",
-  "generatedAt": "2026-11-30T23:23:06.830Z",
+  "generatedAt": "2026-12-04T07:14:38.440Z",
   "live": true,
-  "count": 118,
+  "count": 142,
   "topMatches": [],
   "picks": [
     {
-      "id": "web-your-little-black-book-la-bottega-turns-5-panettone-toast",
-      "title": "La Bottega turns 5: Panettone & Toast",
-      "venue": "La Bottega",
-      "area": "Amsterdam",
-      "when": "Sun 6 Dec · 17:00",
-      "category": "eat",
-      "freshness": "weekend",
-      "outdoor": false,
+      "id": "web-i-amsterdam-christmas-village",
+      "title": "Christmas Village",
+      "venue": "Museumplein",
+      "area": "Oud-Zuid",
+      "when": "Sat 5 Dec & Sun 6 Dec · 12:00–21:00",
+      "category": "market",
+      "freshness": "always",
+      "outdoor": true,
       "kid": true,
-      "price": "€15",
-      "blurb": "Panettone and toast celebration marking La Bottega's fifth anniversary.",
-      "why": "Anniversary celebration",
-      "source": "Your Little Black Book",
-      "link": "https://oazis.app/en/whats-on/amsterdam/food",
+      "price": "free",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1368%2Ch_775%2F51i4p0kpwf9t-neighbourfood-market-westergas-koen-smilde-photography-redactioneel.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.600&fpy=0.550&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1368%2Ch_775%2F51i4p0kpwf9t-neighbourfood-market-westergas-koen-smilde-photography-redactioneel.webp",
+      "blurb": "Fifty wooden chalets with gifts, mulled wine, hot chocolate, and festive food between the Rijksmuseum and Van Gogh Museum.",
+      "why": "Free, iconic festive market, perfect for strolling",
+      "source": "Your Little Black Book · I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/christmas-markets",
       "weatherFit": [
         "HOT",
         "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
+        "COOL"
       ],
       "verify": true,
-      "imageWhy": "none",
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-30",
-      "servePos": 18
+      "buzz": 2,
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.6,
+        0.55
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 104
     },
     {
-      "id": "web-lbb-fort-negen-oliebollen",
-      "title": "Fort Negen Oliebollen",
-      "venue": "Fort Negen",
-      "area": "Amsterdam-West",
-      "when": "Until Sun 6 Dec",
-      "category": "eat",
-      "freshness": "weekend",
+      "id": "web-iams-harlekino-katrien-van-beurden",
+      "title": "Harlekino - Katrien van Beurden",
+      "venue": "Theatre Bellevue",
+      "area": "Leidsekade 90",
+      "when": "Until Sat 9 Jan",
+      "category": "stage",
+      "freshness": "always",
       "outdoor": false,
-      "kid": true,
-      "price": "€",
-      "blurb": "Exceptionally delicious doughnuts worth cycling across the city for; seasonal festive favorite.",
-      "why": "Worth the cross-city bike trip",
-      "source": "Your Little Black Book",
-      "link": "https://duckduckgo.com/?q=Fort%20Negen%20Oliebollen%20Fort%20Negen%20Amsterdam",
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69b9f275d1f5cd5788633443%2FaHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMDE5MF9vcmlnLmpwZw.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.600&fpy=0.525&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69b9f275d1f5cd5788633443%2FaHR0cHM6Ly93d3cudGhlYXRlcmJlbGxldnVlLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWczMDE5MF9vcmlnLmpwZw.webp",
+      "blurb": "Solo performance using theater masks, humor and music to tell personal story of illness and childhood with emotional depth.",
+      "why": "Intimate solo combining humor with raw honesty",
+      "source": "I amsterdam · Your Little Black Book",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/harlekino-katrien-van-beurden",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -58,94 +63,1652 @@
         "VOLATILE"
       ],
       "verify": false,
-      "imageWhy": "none",
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-23",
-      "servePos": 25
-    },
-    {
-      "id": "web-lbb-hartog-s-volkoren-oliebollen",
-      "title": "Hartog's Volkoren Oliebollen",
-      "venue": "Hartog's Volkoren",
-      "area": "Amsterdam",
-      "when": "Until Sun 6 Dec",
-      "category": "eat",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": true,
-      "price": "€",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Foliebollen-amsterdam-IMG_6719.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Foliebollen-amsterdam-IMG_6719.jpg",
-      "blurb": "Fresh-baked whole wheat doughnuts from beloved local bakery; lines form even at 8am for these.",
-      "why": "Cult-favorite whole wheat doughnuts",
-      "source": "Your Little Black Book",
-      "link": "https://www.volkorenbrood.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
+      "buzz": 2,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
+        0.6,
         0.525
       ],
       "editorScore": 6,
       "judgeScore": 6,
-      "firstSeen": "2026-11-23",
-      "servePos": 14
+      "firstSeen": "2026-12-04",
+      "servePos": 28
     },
     {
-      "id": "web-lbb-oliebollenkraam-mercatorplein",
-      "title": "Oliebollenkraam Mercatorplein",
-      "venue": "Oliebollenkraam Mercatorplein",
-      "area": "Amsterdam",
-      "when": "Until Sun 6 Dec",
-      "category": "eat",
-      "freshness": "weekend",
+      "id": "web-iams-sunday-arrangement-scheepvaarthuis-guided-tour",
+      "title": "Sunday arrangement Scheepvaarthuis, guided tour",
+      "venue": "Scheepvaarthuis (Shipping House)",
+      "area": "Prins Hendrikkade 108-114",
+      "when": "Until Sun 1 Aug",
+      "category": "daytrip",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F60bf352865b7c97410eee377%2F8731bace-fc55-4ddd-a68b-78e3124c5e36.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F60bf352865b7c97410eee377%2F8731bace-fc55-4ddd-a68b-78e3124c5e36.webp",
+      "blurb": "Amsterdam School architecture tour with stained glass, sculptures, optional brunch or dining.",
+      "why": "Historic monument with curated cultural experience",
+      "source": "I amsterdam · Your Little Black Book",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/attractions-and-sights/tours/sunday-arrangement-scheepvaarthuis-guided-tour",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "buzz": 2,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 30
+    },
+    {
+      "id": "web-iams-cabaret-de-musical-met-chantal-janzen-in-de-hoofdrol",
+      "title": "Cabaret – De musical met Chantal Janzen in de hoofdrol",
+      "venue": "DeLaMar",
+      "area": "Marnixstraat 402",
+      "when": "Until Sun 17 Jan",
+      "category": "stage",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6916731887ad6326fc416ad0%2Fcaberet-6mb.webp&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6916731887ad6326fc416ad0%2Fcaberet-6mb.webp",
+      "blurb": "Chantal Janzen returns to stage as Sally Bowles in new Dutch version of classic musical set in 1930s Berlin.",
+      "why": "Acclaimed actress in classic musical revival",
+      "source": "I amsterdam · Your Little Black Book",
+      "link": "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/cabaret-de-musical-met-chantal-janzen-in-de-hoofdrol",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "buzz": 2,
+      "imageWhy": "organiser",
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-09-28",
+      "servePos": 63
+    },
+    {
+      "id": "web-lbb-tips-amsterdam-updates",
+      "title": "AMSTERDAM UPDATES",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
       "outdoor": true,
-      "kid": true,
-      "price": "€",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Foliebollen-amsterdam-IMG_9017.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Foliebollen-amsterdam-IMG_9017.jpg",
-      "blurb": "Seasonal street stall serving classic doughnuts and variations; convenient stop after work.",
-      "why": "Quick festive treat on your commute",
+      "kid": false,
+      "price": "free",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2FAmsterdam-Weekend-Guide-tips-overzicht-2027-ylbb-winter.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.650&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2FAmsterdam-Weekend-Guide-tips-overzicht-2027-ylbb-winter.jpg",
+      "blurb": "Sign up for the newsletter and receive the new AMSTERDAM BUCKETLIST BOOK for free. * \" indicates required fields Company This field is intended for validation…",
+      "why": "One of LBB's weekend tips",
       "source": "Your Little Black Book",
-      "link": "https://duckduckgo.com/?q=Oliebollenkraam%20Mercatorplein%20Oliebollenkraam%20Mercatorplein%20Amsterdam",
+      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
       "verify": false,
-      "imageWhy": "organiser",
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.65
+      ],
+      "editorScore": 1,
+      "judgeScore": 1,
+      "firstSeen": "2026-12-04",
+      "servePos": 129
+    },
+    {
+      "id": "web-lbb-tips-2-ij-hallen",
+      "title": "2 IJ-hallen",
+      "venue": "NDSM Loods, NDSM-Plein 1, Amsterdam-Noord <strong> More info",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660",
+      "blurb": "For vintage, second-hand clothing, and interior items, IJ-Hallen remains one of the largest markets in Amsterdam.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://ijhallen.nl/agenda.php",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "venue",
+      "imageFocal": [
+        0.5,
+        0.55
+      ],
+      "editorScore": 8,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 101
+    },
+    {
+      "id": "web-lbb-tips-2-want-to-see-large-yayoi-kusama-exhibition-at-t",
+      "title": "2 WANT TO SEE: LARGE YAYOI KUSAMA EXHIBITION AT THE STEDELIJK",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "You'll want to put this one on your list for the weekend (or one of the upcoming weekends): the major retrospective of Yayoi Kusama is currently on view at the…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://tiqets.tpo.lv/d7WnwhuB",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-12-04",
+      "servePos": 31
+    },
+    {
+      "id": "web-lbb-tips-3-just-opened-elan-the-new-restaurant-from-the-t",
+      "title": "3 Just opened: Élan, the new restaurant from the team behind Roux",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Felanamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Felan-team-amsterdam-1-1.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Felanamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Felan-team-amsterdam-1-1.webp",
+      "blurb": "A new restaurant opening in De Pijp to add to your list! Élan has opened on Frans Halsstraat, the new restaurant by Roos Bierhoff and Allon Niesen, whom you…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://elanamsterdam.nl/elan/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.6
+      ],
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-12-04",
+      "servePos": 9
+    },
+    {
+      "id": "web-lbb-tips-6-just-opened-wils-cafe-opens-on-the-weesperzijd",
+      "title": "6 Just opened: Wils Café opens on the Weesperzijde",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "A new address to add to your list! Wils Café is now open on Weesperzijde. Chef Joris Bijdendijk's new establishment has the character of a French bistro, but…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/p/Dfgp_tEN4Ea/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 44
+    },
+    {
+      "id": "web-lbb-tips-7-just-opened-the-jollof-club",
+      "title": "7 Just opened: The Jollof Club",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.kookboekhandel.com%2Fcdn%2Fshop%2Ffiles%2FNicolas-1.jpg%3Fv%3D1760095844%26width%3D1445&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.kookboekhandel.com%2Fcdn%2Fshop%2Ffiles%2FNicolas-1.jpg%3Fv%3D1760095844%26width%3D1445",
+      "blurb": "Great news for lovers of West African cuisine! The Jollof Club is finally getting a permanent location in Amsterdam.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/jollofclub/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "curated",
+      "imageFocal": [
+        0.5,
+        0.5499999999999999
+      ],
+      "editorScore": 9,
+      "judgeScore": 7,
+      "firstSeen": "2026-12-04",
+      "servePos": 3
+    },
+    {
+      "id": "web-lbb-tips-8-just-opened-new-food-hall-kade-noord",
+      "title": "8 Just opened: new food hall Kade Noord",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fkade-noord.yourhospitalitywebsite.com%2Fupload%2Fheading%2Fhome-2000x1000_2.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fkade-noord.yourhospitalitywebsite.com%2Fupload%2Fheading%2Fhome-2000x1000_2.webp",
+      "blurb": "There is a new hospitality spot by the water in Amsterdam North! Kade Noord is a new venue spanning a whopping 1.000 m².",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://kade-noord.com/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
       "imageFocal": [
         0.5,
         0.5
       ],
       "editorScore": 5,
       "judgeScore": 5,
-      "firstSeen": "2026-11-23",
-      "servePos": 92
+      "firstSeen": "2026-12-04",
+      "servePos": 15
     },
     {
-      "id": "web-lbb-de-vrouwen-van-liga-nieuw-beelden",
-      "title": "De vrouwen van Liga Nieuw Beelden",
-      "venue": "Van Eesteren Museum",
-      "area": "Amsterdam",
-      "when": "Until Sun 7 Feb",
-      "category": "art",
+      "id": "web-lbb-tips-10-just-opened-the-salon-of-the-team-behind-de-t",
+      "title": "10 Just opened: The Salon of the team behind De Tros",
+      "venue": "De Salon, Witte de Wi",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
       "freshness": "always",
       "outdoor": false,
       "kid": false,
       "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fmuseumagenda-tentoonstellingen-amsterdam-2026-van-eesteren-museum.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fmuseumagenda-tentoonstellingen-amsterdam-2026-van-eesteren-museum.jpg",
-      "blurb": "Retrospective on women artists in Liga Nieuw Beelden movement including painting, sculpture, graphics and architecture.",
-      "why": "Overlooked female artists from post-war modernism",
+      "blurb": "A new restaurant to add to your list! You can now find De Salon on Witte de Withstraat, the new establishment from the team behind Buurtcafé De Tros.",
+      "why": "One of LBB's weekend tips",
       "source": "Your Little Black Book",
-      "link": "https://duckduckgo.com/?q=De%20vrouwen%20van%20Liga%20Nieuw%20Beelden%20Van%20Eesteren%20Museum%20Amsterdam",
+      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 40
+    },
+    {
+      "id": "web-lbb-tips-11-just-opened-polish-apple-pie-at-krush",
+      "title": "11 just opened: Polish apple pie at Krush",
+      "venue": "Jacob van Lennepstraat 60, Amsterdam-West",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "A new tip for everyone who loves apple pie! At Krush on Jacob van Lennepstraat, it's all about szarlotka, the Polish version of apple pie.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 46
+    },
+    {
+      "id": "web-lbb-tips-12-just-opened-dinamo-pizza",
+      "title": "12 Just opened: Dinamo Pizza",
+      "venue": "Elandsgracht 64, Amsterdam-Cent",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "For a good New York-style pizza slice, you can now also head to the Elandsgracht. At Dinamo Pizza, they bake pizzas measuring a whopping 50 centimeters, which…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://dinamopizza.com/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 48
+    },
+    {
+      "id": "web-lbb-tips-13-just-opened-restaurant-wiechmann",
+      "title": "13 Just opened: Restaurant Wiechmann",
+      "venue": "Prinsengrac",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "A new restaurant opening on the Prinsengracht to add to your list: Restaurant Wiechmann. The former breakfast room of Hotel Wiechmann is getting a new lease on…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/restaurant.wiechmann/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 50
+    },
+    {
+      "id": "web-lbb-tips-14-just-opened-vin-fou-in-oud-west",
+      "title": "14 Just opened: Vin Fou in Oud-West",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "New on Jan Pieter Heijestraat: Vin Fou , the new French restaurant and bistro by Angelo Kremmydas, whom you also know from Gitane and Massalia.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/vinfou-website",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 34
+    },
+    {
+      "id": "web-lbb-tips-15-just-opened-sea-palace-cafe",
+      "title": "15 Just opened: Sea Palace Café",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fseapalace.nl%2Fwp-content%2Fuploads%2F2020%2F03%2FSeaPalaceAmsterdam-evening-01.png&w=800&h=1200&fit=cover&a=focal&fpx=0.700&fpy=0.550&output=jpg&default=https%3A%2F%2Fseapalace.nl%2Fwp-content%2Fuploads%2F2020%2F03%2FSeaPalaceAmsterdam-evening-01.png",
+      "blurb": "New to the iconic Sea Palace on the Oosterdok: Sea Palace Café, a café and Chinese bakery run by the third generation of the But family.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.seapalace.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.7,
+        0.55
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 24
+    },
+    {
+      "id": "web-lbb-tips-16-just-opened-kaf-on-the-prinsengracht",
+      "title": "16 Just opened: KAF on the Prinsengracht",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "New on the Prinsengracht: KAF, a sourdough bakery and specialty coffee roastery where everything revolves around craftsmanship.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/kaf_amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 42
+    },
+    {
+      "id": "web-lbb-tips-17-just-opened-bistro-de-fles-on-the-prinsengrac",
+      "title": "17 Just opened: Bistro de Fles on the Prinsengracht",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F396d30_87ce559441a0450da83090668454043b~mv2.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.700&fpy=0.500&output=jpg&default=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F396d30_87ce559441a0450da83090668454043b~mv2.jpg",
+      "blurb": "New on the Prinsengracht: Bistro de Fles, an atmospheric bistro in the basement with a dark, warm interior and a strong focus on wine and good food.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://bistrodefles.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.7,
+        0.5
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 32
+    },
+    {
+      "id": "web-lbb-tips-18-just-opened-spin-listening-bar-pool-cafe-in-o",
+      "title": "18 Just opened: SPIN. Listening Bar & Pool Café in Oud-West",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F69df684f5ca4704e1d21424b%2F4d69324a-d19f-43e5-b33c-d0bac33e41d9%2Fspin-bar-amsterdam-hi-fi-listening-pool-header-home.jpg%3Fformat%3D2500w&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F69df684f5ca4704e1d21424b%2F4d69324a-d19f-43e5-b33c-d0bac33e41d9%2Fspin-bar-amsterdam-hi-fi-listening-pool-header-home.jpg%3Fformat%3D2500w",
+      "blurb": "New to the spot where Panache used to be on Ten Katestraat is SPIN., a hi-fi listening bar and pool café where music, food, cocktails, and pool come together.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.spin-bar.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.575,
+        0.5
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 13
+    },
+    {
+      "id": "web-lbb-tips-20-just-opened-kiseki-sake-bar-food",
+      "title": "20 Just opened: KISEKI Sake Bar & Food",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fkisekiamsterdam.nl%2Fkka%2Fwp-content%2Fuploads%2F2026%2F06%2FTerras-Kiseki.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.175&fpy=0.400&output=jpg&default=https%3A%2F%2Fkisekiamsterdam.nl%2Fkka%2Fwp-content%2Fuploads%2F2026%2F06%2FTerras-Kiseki.webp",
+      "blurb": "New in the Helmersbuurt: KISEKI Sake Bar & Food, a cozy Japanese sake bar where you can also enjoy a great meal.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://kisekiamsterdam.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.175,
+        0.4
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 17
+    },
+    {
+      "id": "web-lbb-tips-21-just-opened-bar-francois",
+      "title": "21 Just opened: Bar François",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "A new wine bar opened on Douwes Dekkerstraat this week. Bar François is the place to be for natural wine and small plates, and it has a very cozy atmosphere.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/bar_francois/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 36
+    },
+    {
+      "id": "web-lbb-tips-22-just-opened-vermut-in-oud-west",
+      "title": "22 Just opened: Vermut in Oud-West",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "The Jan Pieter Heijestraat has gained another great spot. At Vermut, you can enjoy sitting on the terrace or inside the warm interior.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 38
+    },
+    {
+      "id": "web-lbb-tips-23-just-opened-gastropub-t-lemmeke",
+      "title": "23 Just opened: gastropub 't Lemmeke",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F07%2Fbeste-nieuwe-restaurants-amsterdam-2026-update.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F07%2Fbeste-nieuwe-restaurants-amsterdam-2026-update.jpg",
+      "blurb": "Amsterdam has a new favorite. Behind 't Lemmeke is the same team as behind Wijmpje Beukers, Schotsheuvel, and De Zingende Zwaan, but this time it is all about…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/lemmeke-info",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.6
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 19
+    },
+    {
+      "id": "web-lbb-tips-6-just-outside-amsterdam-waving-goodbye-to-sinte",
+      "title": "6 Just outside Amsterdam: waving goodbye to Sinterklaas at Muiderslot Castle",
+      "venue": "",
+      "area": "",
+      "when": "Sun 6 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "free",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmuiderslot.nl%2Fwp-content%2Fuploads%2F2026%2F09%2FSinterklaas-5.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fmuiderslot.nl%2Fwp-content%2Fuploads%2F2026%2F09%2FSinterklaas-5.jpg",
+      "blurb": "Are you also a fan of Muiderslot Castle in Muiden? This weekend there is an extra reason to visit the castle with the children.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://muiderslot.nl/activiteit/sinterklaas-uitzwaaien/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.5499999999999999
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 103
+    },
+    {
+      "id": "web-lbb-tips-2-dim-sum-sunday-cornerstore-x-tabletop-kitchen",
+      "title": "2 Dim Sum Sunday: Cornerstore x Tabletop Kitchen",
+      "venue": "",
+      "area": "",
+      "when": "Sun 6 Dec",
+      "category": "eat",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "A good reason to take the ferry to Amsterdam-Noord on Sunday! For the monthly Dim Sum Sunday at Cornerstore, Josephine and Isabelle from Tabletop Kitchen, who…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://csnoord.com/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 8,
+      "judgeScore": 8,
+      "firstSeen": "2026-12-04",
+      "servePos": 6
+    },
+    {
+      "id": "web-lbb-tips-10-party-on-sunday-sinterklaas-at-the-world-muse",
+      "title": "10 Party on Sunday: Sinterklaas at the World Museum Amsterdam (6+)",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Famsterdam.wereldmuseum.nl%2Fsites%2Fdefault%2Ffiles%2Fsinterklaasje%2520bonne%2520bonne%2520bon%2520%25282%2529.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.350&output=jpg&default=https%3A%2F%2Famsterdam.wereldmuseum.nl%2Fsites%2Fdefault%2Ffiles%2Fsinterklaasje%2520bonne%2520bonne%2520bon%2520%25282%2529.jpeg",
+      "blurb": "The Sinterklaas program also starts this weekend at the World Museum Amsterdam! During Feest op zondag, children aged 6 and up will discover more about the…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://amsterdam.wereldmuseum.nl/nl/zien-en-doen/activiteiten/iedere-zondag-feest",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.35
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 113
+    },
+    {
+      "id": "web-lbb-tips-5-new-in-the-jordaan-capri-enoteca-e-cucina-open",
+      "title": "5 New in the Jordaan: Capri Enoteca e Cucina opens!",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fenoteca-capri-amsterdam-4.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fenoteca-capri-amsterdam-4.jpg",
+      "blurb": "Great news for lovers of Italian cuisine! The team behind restaurant Toscanini is opening a new spot in the Jordaan this week: Capri Enoteca e Cucina.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/enoteca-capri-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 26
+    },
+    {
+      "id": "web-lbb-tips-1-cross-connections-three-days-of-art-and-design",
+      "title": "1 CROSS-CONNECTIONS: three days of art and design in the NDSM Loods",
+      "venue": "",
+      "area": "",
+      "when": "Fri 4 Dec",
+      "category": "art",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.ndsmloods.nl%2Fwp-content%2Fuploads%2F2026%2F10%2FSocial-Media-Aankondiging.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.ndsmloods.nl%2Fwp-content%2Fuploads%2F2026%2F10%2FSocial-Media-Aankondiging.jpg",
+      "blurb": "Are you always on the lookout for unique art and design for your home? This weekend, the maker communities of De Hoop and the NDSM Loods are organizing…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.ndsmloods.nl/evenement/dwarsverband/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.5499999999999999
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 1
+    },
+    {
+      "id": "web-lbb-tips-4-lego-minecraft-roblox-winter-workshops-for-kid",
+      "title": "4 LEGO, Minecraft & Roblox: winter workshops for kids (ages 4 to 12)",
+      "venue": "",
+      "area": "",
+      "when": "Sun 13 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "blurb": "Do you have a little LEGO, Minecraft, or Roblox fan at home? This Sunday, three special Christmas workshops are being organized at Impact Academies in Oud-West…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://impact-academies.nl/nl/amsterdam/workshops",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-04",
+      "servePos": 140
+    },
+    {
+      "id": "web-lbb-tips-3-children-s-day-festival-merdeka-in-amsterdam-z",
+      "title": "3 Children's Day Festival: Merdeka! in Amsterdam-Zuidoost (ages 2 to 12)",
+      "venue": "",
+      "area": "",
+      "when": "Sun 6 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "blurb": "A cultural festival especially for children! On Sunday, OSCAM is organizing the annual Kinderdag Festival at various locations in the Amsterdamse Poort.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.eventbrite.nl/e/kinderdag-festival-merdeka-tickets-2003396876989",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 107
+    },
+    {
+      "id": "web-lbb-noordoogst-buitenmarkt",
+      "title": "NoordOogst Buitenmarkt",
+      "venue": "NoordOogst",
+      "area": "Amsterdam-Noord",
+      "when": "Sat 5 Dec · 11:00–16:00",
+      "category": "market",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "Free",
+      "blurb": "Green outdoor market with local Amsterdam-Noord producers, food, drink, and maker goods.",
+      "why": "Community market with artisan local finds",
+      "source": "Your Little Black Book",
+      "link": "https://duckduckgo.com/?q=NoordOogst%20Buitenmarkt%20NoordOogst%20Amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "imageWhy": "none",
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 112
+    },
+    {
+      "id": "web-lbb-tips-1-cabinet-festive-edition",
+      "title": "1 CABINET festive edition",
+      "venue": "Centrale Markthal, Jan van Galenstraat 4, Amsterdam-West <st",
+      "area": "",
+      "when": "Sat 12 Dec – Sun 13 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "blurb": "After the October edition, CABINET returns to the Centrale Markthal in December for a special festive edition.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://centralemarkthal.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-04",
+      "servePos": 141
+    },
+    {
+      "id": "web-lbb-tips-7-to-the-children-s-theatre-four-seasons-at-blac",
+      "title": "7 To the children's theatre: Four Seasons at Black Cat Theatre (ages 1 to 6)",
+      "venue": "",
+      "area": "",
+      "when": "Sat 5 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "blurb": "The Black Cat Theatre in Amsterdam-West is a theatre entirely designed for toddlers and preschoolers.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://blackcattheatre.nl/kindervoorstellingen/vier-seizoenen/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 115
+    },
+    {
+      "id": "web-lbb-evening-market-at-amstel1",
+      "title": "Evening Market at Amstel1",
+      "venue": "Amstel1, Lichtstraat",
+      "area": "Amsterdam-Centrum",
+      "when": "Fri 4 Dec · 15:00–21:00, Sat 5 Dec · 12:00–21:00",
+      "category": "market",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": true,
+      "price": "Free",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Famstel1.nl%2Fwp-content%2Fuploads%2F2026%2F11%2FDSC_5222-Amstel1_highres_roxannewilm-scaled.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.400&fpy=0.500&output=jpg&default=https%3A%2F%2Famstel1.nl%2Fwp-content%2Fuploads%2F2026%2F11%2FDSC_5222-Amstel1_highres_roxannewilm-scaled.jpg",
+      "blurb": "Covered market with street food stalls and local makers selling handmade Christmas gifts.",
+      "why": "Global streetfood and artisan holiday shopping",
+      "source": "Your Little Black Book",
+      "link": "https://amstel1.nl/agenda/avondmarkt-4-december/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.39999999999999997,
+        0.5
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "buzz": 1,
+      "firstSeen": "2026-12-04",
+      "servePos": 21
+    },
+    {
+      "id": "web-lbb-tips-3-javaplein-vintage-market",
+      "title": "3 Javaplein Vintage Market",
+      "venue": "Javaplein, Amsterdam East <strong>",
+      "area": "",
+      "when": "Sat 12 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "blurb": "A Vintage Market is scheduled to take place on Javaplein again in December. It is a market where you can browse through second-hand clothing, vintage finds…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://vintagemarktamsterdam.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-04",
+      "servePos": 142
+    },
+    {
+      "id": "web-lbb-tips-4-art-design-vintage-market",
+      "title": "4 Art, Design & Vintage Market",
+      "venue": "De Hallen Amsterdam, Hannie Dankbaarpassage 47, Amsterdam-We",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F686e63afec9cfa367eaa1fb8%2F6afeeac5fb714856dbbbb148_image00055.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.475&fpy=0.525&output=jpg&default=https%3A%2F%2Fcdn.prod.website-files.com%2F686e63afec9cfa367eaa1fb8%2F6afeeac5fb714856dbbbb148_image00055.jpeg",
+      "blurb": "The Art, Design & Vintage Market will return to the Passage of De Hallen several times in the coming months.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.dehallen-amsterdam.nl/agenda",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.475,
+        0.525
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 123
+    },
+    {
+      "id": "web-lbb-tips-5-outdoor-market-noordoogst",
+      "title": "5 Outdoor Market NoordOogst",
+      "venue": "NoordOogst, Meteorenweg 272-280, Amsterdam-Noord",
+      "area": "",
+      "when": "This weekend",
+      "category": "market",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "blurb": "An outdoor market is held on the green grounds of NoordOogst every first Saturday of the month.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 114
+    },
+    {
+      "id": "web-lbb-tips-6-sunday-market-at-westergas",
+      "title": "6 Sunday Market at Westergas",
+      "venue": "",
+      "area": "",
+      "when": "Sun 6 Dec",
+      "category": "market",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.sundaymarket.nl%2Fwp-content%2Fuploads%2F2026%2F08%2Fwestergas-hero.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.sundaymarket.nl%2Fwp-content%2Fuploads%2F2026%2F08%2Fwestergas-hero.jpg",
+      "blurb": "Now that Sinterklaas has almost left the country, it is time to shop for Christmas gifts!",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.sundaymarket.nl/markt/sunday-market-westergas-2026-12-06/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 97
+    },
+    {
+      "id": "web-iams-the-bookshop-kids",
+      "title": "The Bookshop Kids",
+      "venue": "Stadsschouwburg Amsterdam",
+      "area": "Leidseplein 26",
+      "when": "Until Sun 6 Jun",
+      "category": "stage",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": true,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69c5cad954e55f1b216fce03%2Fheader-website-BJ-3.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.525&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69c5cad954e55f1b216fce03%2Fheader-website-BJ-3.webp",
+      "blurb": "Did you know that a special children's program is organized every first Sunday of the month in the pink Bookshop of International Theatre Amsterdam?",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/the-bookshop-kids",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.525,
+        0.5
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 22
+    },
+    {
+      "id": "web-lbb-tips-11-the-ice-rink-on-museumplein-is-open-again",
+      "title": "11 The ice rink on Museumplein is open again.",
+      "venue": "",
+      "area": "",
+      "when": "Until Sat 16 Jan",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "blurb": "The winter season in Amsterdam has officially begun, as the ice rink on Museumplein is open again!",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/schaatsbaan-museumplein-amsterdam-2026/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 131
+    },
+    {
+      "id": "web-lbb-tips-19-afternoon-tea-at-mandarin-oriental-conservato",
+      "title": "19 Afternoon Tea at Mandarin Oriental Conservatory",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "In the mood to catch up properly over Afternoon Tea? At Mandarin Oriental Conservatorium, Amsterdam, you can join us for Notes of Summer from Thursday through…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/Weekend-guide-MO-afternoon-tea",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 52
+    },
+    {
+      "id": "web-lbb-tips-1-an-evening-full-of-live-music-by-candlelight-d",
+      "title": "1 An evening full of live music by candlelight during Candlelight",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapplications-media.feverup.com%2Fimage%2Fupload%2Ff_auto%2Ffever2%2Ffilter%2Fphoto%2Ff9199bae-9712-11ed-9d51-52fea6809c48.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapplications-media.feverup.com%2Fimage%2Fupload%2Ff_auto%2Ffever2%2Ffilter%2Fphoto%2Ff9199bae-9712-11ed-9d51-52fea6809c48.jpg",
+      "blurb": "With the dark December evenings, I think the Candlelight concerts fit the season particularly well.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://fever.pxf.io/ZVM5bR",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 2,
+      "judgeScore": 2,
+      "buzz": 1,
+      "firstSeen": "2026-12-04",
+      "servePos": 127
+    },
+    {
+      "id": "web-lbb-tips-1-cafe-caron-celebrates-its-10th-anniversary-wit",
+      "title": "1 Café Caron celebrates its 10th anniversary with ten classics",
+      "venue": "",
+      "area": "",
+      "when": "Until Thu 10 Dec",
+      "category": "eat",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fcafecaron.nl%2Fwp-content%2Fuploads%2F2024%2F03%2FCafe-Caron-Amsterdam.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fcafecaron.nl%2Fwp-content%2Fuploads%2F2024%2F03%2FCafe-Caron-Amsterdam.jpeg",
+      "blurb": "Ten years ago, the Caron family opened their first restaurant on Frans Halsstraat in De Pijp. And that is being celebrated!",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://cafecaron.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.55
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 11
+    },
+    {
+      "id": "web-lbb-tips-24-these-are-more-new-restaurants-in-amsterdam-t",
+      "title": "24 These are more new restaurants in Amsterdam to have on your radar:",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "The Polder Bird REM (led by the team behind, among others: Helling7 & Verlan) Bouillon d'Amsterdam & Petite Bouillon Nara Nara Bonburger North Bar How Café…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://wontonams.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-04",
+      "servePos": 56
+    },
+    {
+      "id": "web-lbb-tips-25-these-new-addresses-are-what-you-want-to-know",
+      "title": "25 These new addresses are what you want to know for your next coffee, bakery, snacks, or ",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "View the complete YLBB list with all new coffee bars, bakeries, and sandwich tips here >> Kikiboba Amour Amer Bagelboy (Spui) Gorgo Jiji Taiwanese Fried…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.instagram.com/flourshopamsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04",
+      "servePos": 54
+    },
+    {
+      "id": "web-lbb-tips-3-vintage-shopping-at-parafanalia-in-paradiso",
+      "title": "3 Vintage shopping at Parafanalia in Paradiso",
+      "venue": "",
+      "area": "",
+      "when": "Sat 5 Dec",
+      "category": "market",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FAmsterdam_Paradiso.jpg%2F1280px-Amsterdam_Paradiso.jpg&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FAmsterdam_Paradiso.jpg%2F1280px-Amsterdam_Paradiso.jpg",
+      "blurb": "Anyone still looking for last-minute Sinterklaas gifts or wanting to start shopping for under the Christmas tree should head to Paradiso on Saturday.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.paradiso.nl/programma/parafanalia-vintagemarkt/2947758",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "venue",
+      "imageFocal": [
+        0.425,
+        0.5499999999999999
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 75
+    },
+    {
+      "id": "web-lbb-tips-5-friday-night-crafts-at-cafe-atelier",
+      "title": "5 Friday Night Crafts at Café Atelier",
+      "venue": "",
+      "area": "",
+      "when": "Fri 4 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6894ba9e651da36d80ab8e2f%2F493da891-3d2c-4fee-8993-054a3b70dd9b%2FIMG_2007.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.400&fpy=0.650&output=jpg&default=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6894ba9e651da36d80ab8e2f%2F493da891-3d2c-4fee-8993-054a3b70dd9b%2FIMG_2007.jpg",
+      "blurb": "Looking for something different from Friday afternoon drinks? Every first Friday of the month, Café Atelier on Postjesweg is also open in the evening for…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.cafe-atelier.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.4,
+        0.65
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 77
+    },
+    {
+      "id": "web-lbb-tips-5-picking-up-a-shoe-from-sinterklaas-in-the-amst",
+      "title": "5 Picking up a shoe from Sinterklaas in the Amsterdam Forest",
+      "venue": "",
+      "area": "",
+      "when": "Fri 4 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "blurb": "Want to enjoy the outdoors with the kids for a bit before Sinterklaas Eve begins? Combine a walk through the Amsterdamse Bos on Saturday with a visit to the…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.amsterdamsebos.nl/boskalender/05-12-sinterklaas-boswinkel/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 117
+    },
+    {
+      "id": "web-lbb-lunchconcert-in-het-concertgebouw",
+      "title": "Lunchconcert in het Concertgebouw",
+      "venue": "Concertgebouw",
+      "area": "Amsterdam",
+      "when": "Sun 6 Dec",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": true,
+      "price": "Free (reservation required)",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fres.klook.com%2Fimages%2Ffl_lossy.progressive%2Cq_65%2Fc_fill%2Cw_1295%2Ch_863%2Cf_auto%2Fw_80%2Cx_15%2Cy_15%2Cg_south_west%2Cl_klook_water%2Factivities%2Fvzsaj69cjxg6biod1jwm%2FAmsterdamTheRoyalConcertgebouwGuidedTour.jpg&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fres.klook.com%2Fimages%2Ffl_lossy.progressive%2Cq_65%2Fc_fill%2Cw_1295%2Ch_863%2Cf_auto%2Fw_80%2Cx_15%2Cy_15%2Cg_south_west%2Cl_klook_water%2Factivities%2Fvzsaj69cjxg6biod1jwm%2FAmsterdamTheRoyalConcertgebouwGuidedTour.jpg",
+      "blurb": "Free lunchtime concert at iconic concert hall, featuring rotating classical performances from 12:30-13:00.",
+      "why": "Free quality classical music at historic venue",
+      "source": "Your Little Black Book",
+      "link": "https://www.concertgebouw.nl/lunchconcerten",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "venue",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-09-18",
+      "servePos": 35
+    },
+    {
+      "id": "web-lbb-cinderella-het-nationale-ballet",
+      "title": "Cinderella – Het Nationale Ballet",
+      "venue": "Nationale Opera Ballet",
+      "area": "Amsterdam",
+      "when": "Until Sat 2 Jan",
+      "category": "stage",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": true,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Ftheater-agenda-amsterdam-2026.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.525&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Ftheater-agenda-amsterdam-2026.jpg",
+      "blurb": "Prokofiev's Cinderella ballet features spectacular dance, fairytale sets, and Christopher Wheeldon's accessible choreography.",
+      "why": "Classic fairytale ballet perfect for families",
+      "source": "Your Little Black Book",
+      "link": "https://www.operaballet.nl/het-nationale-ballet/2026-2027/cinderella?",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.525,
+        0.525
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 37
+    },
+    {
+      "id": "web-lbb-tips-8-noordermarkt",
+      "title": "8 noordermarkt",
+      "venue": "Noordermarkt 1, Amsterdam",
+      "area": "",
+      "when": "Every Saturday",
+      "category": "market",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": false,
+      "price": "",
+      "blurb": "Every Saturday, this is the place for your organic groceries, and on Mondays, you can shop for vintage, curiosities, and antiques.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/beste-stands-lindengracht-noordermarkt/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "none",
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 110
+    },
+    {
+      "id": "web-lbb-tips-2-rough-rascals-at-pllek-getting-creative-with-t",
+      "title": "2 Rough Rascals at Pllek: getting creative with Technika10 (ages 4 to 12)",
+      "venue": "",
+      "area": "",
+      "when": "Every Sunday",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fpllek.nl%2Fwp-content%2Fuploads%2F2022%2F08%2FTechnika-2.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.450&output=jpg&default=https%3A%2F%2Fpllek.nl%2Fwp-content%2Fuploads%2F2022%2F08%2FTechnika-2.jpg",
+      "blurb": "Looking for a lovely Sunday afternoon with the whole family in Amsterdam North? Every Sunday, Pllek organizes the children's program Ruige Rakkers, featuring a…",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://pllek.nl/en/childrens-program-at-pllek-ruige-rakkers/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.45
+      ],
+      "editorScore": 6,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 109
+    },
+    {
+      "id": "web-lbb-wereldkerstcircus-in-carr",
+      "title": "Wereldkerstcircus in Carré",
+      "venue": "Koninklijk Theater Carré",
+      "area": "Amsterdam",
+      "when": "Until Sun 3 Jan",
+      "category": "stage",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": true,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg",
+      "blurb": "World Christmas Circus celebrates 40th anniversary with spectacular circus acts in Amsterdam's most beautiful theatre setting.",
+      "why": "Iconic circus tradition with world-class acrobatics",
+      "source": "Your Little Black Book",
+      "link": "https://carre.nl/voorstelling/wereldkerstcircus-2627",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -159,14 +1722,81 @@
         0.5,
         0.55
       ],
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-30",
-      "servePos": 22
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 39
     },
     {
-      "id": "web-lbb-tips-sunday-market",
-      "title": "Sunday Market",
+      "id": "web-lbb-tips-1-winter-vondelland-at-the-blue-teahouse",
+      "title": "1 Winter Vondelland at the Blue Teahouse",
+      "venue": "",
+      "area": "",
+      "when": "Every Sunday",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": true,
+      "kid": true,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimg.imageboss.me%2Fbrouwerij-het-ij-assets%2Fcdn%2Fformat%3Awebp%2Fimages%2FProeflokalen%2Fblauwe-theehuis%2Ft-Blauwe-Theehuis-van-bovenaf.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fimg.imageboss.me%2Fbrouwerij-het-ij-assets%2Fcdn%2Fformat%3Awebp%2Fimages%2FProeflokalen%2Fblauwe-theehuis%2Ft-Blauwe-Theehuis-van-bovenaf.jpg",
+      "blurb": "One of my favorite things to do on a Sunday in winter is a long walk through the city with a stop along the way for something warm.",
+      "why": "One of LBB's weekend tips",
+      "source": "Your Little Black Book",
+      "link": "https://www.yourlittleblackbook.me/en/reserveren-Blauwe-theehuis-2026",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "imageWhy": "event-page",
+      "imageFocal": [
+        0.5,
+        0.55
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-04",
+      "servePos": 125
+    },
+    {
+      "id": "web-iams-amsterdam-light-festival",
+      "title": "Amsterdam Light Festival",
+      "venue": "Diverse locaties / Various locations",
+      "area": "",
+      "when": "Until Sun 17 Jan",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ae9b73467464de966397efc%2Ftheleapalflandscape1-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.400&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ae9b73467464de966397efc%2Ftheleapalflandscape1-cropped.webp",
+      "blurb": "It is time again for one of the most beautiful winter traditions in Amsterdam! From Thursday, November 26, the city will be the setting for the 15th edition of…",
+      "why": "One of LBB's weekend tips",
+      "source": "I amsterdam · Your Little Black Book · Amsterdam Light Festival",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/amsterdam-light-festival",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "LBB weekendtips",
+      "buzz": 3,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.4
+      ],
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-11-23",
+      "servePos": 69
+    },
+    {
+      "id": "web-guide-iams-print-buddies-market",
+      "title": "Print Buddies Market",
       "venue": "",
       "area": "",
       "when": "This weekend",
@@ -175,92 +1805,28 @@
       "outdoor": true,
       "kid": false,
       "price": "",
-      "blurb": "The Sunday Market will be traveling to various locations in Amsterdam over the coming months.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book · AmsterdamTips.com · I amsterdam",
-      "link": "https://www.sundaymarket.nl/agenda/",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.themakermarket.nl%2Fassets%2Fairtable%2FatticvuKEPAmpAdFX-sf0.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.750&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.themakermarket.nl%2Fassets%2Fairtable%2FatticvuKEPAmpAdFX-sf0.jpg",
+      "blurb": "If you love prints and illustrations, this market at the town hall at Waterlooplein is for you.",
+      "why": "In I amsterdam's weekend guide",
+      "source": "I amsterdam · Your Little Black Book",
+      "link": "https://www.themakermarket.nl/markten/amsterdam-amstel1-december-2026",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
       "verify": false,
-      "guide": "LBB weekendtips",
-      "buzz": 3,
-      "imageWhy": "none",
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-09-17",
-      "servePos": 94
-    },
-    {
-      "id": "web-iams-yayoi-kusama",
-      "title": "Yayoi Kusama",
-      "venue": "Stedelijk Museum - Modern and Contemporary Art and Design",
-      "area": "Museumplein 10",
-      "when": "Until Sun 31 Jan",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": true,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a9592cffc761f1e3d9c8681%2Fkusama2010-1.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.400&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a9592cffc761f1e3d9c8681%2Fkusama2010-1.webp",
-      "blurb": "Over 500 immersive works spanning Kusama's infinite mirror rooms, pumpkin sculptures, and polka-dot infinity. Meditative and visually stunning.",
-      "why": "Runs until Jan 31; Saturday/Sunday short lectures included",
-      "source": "I amsterdam · Your Little Black Book · Stedelijk",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/yayoi-kusama",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "buzz": 3,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.4
-      ],
-      "editorScore": 8,
-      "judgeScore": 8,
-      "firstSeen": "2026-09-10",
-      "servePos": 24
-    },
-    {
-      "id": "web-iams-pure-markt",
-      "title": "Pure Markt",
-      "venue": "Diverse locaties/various locations",
-      "area": "Dam",
-      "when": "Until Sun 20 Dec",
-      "category": "out",
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6307671aa418187479f0726d%2FPureMarkt-1800x1020.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6307671aa418187479f0726d%2FPureMarkt-1800x1020.webp",
-      "blurb": "On Sunday, November 29, the Pure Markt will once again be located in Park Frankendael in Amsterdam East.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book · Maps",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/pure-markt",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
+      "guide": "I amsterdam weekend guide · LBB weekendtips",
       "buzz": 2,
-      "imageWhy": "organiser",
+      "imageWhy": "event-page",
       "imageFocal": [
-        0.5,
-        0.5
+        0.75,
+        0.525
       ],
-      "editorScore": 8,
+      "editorScore": 6,
       "judgeScore": 6,
-      "firstSeen": "2026-08-29",
-      "servePos": 114
+      "firstSeen": "2026-11-30",
+      "servePos": 99
     },
     {
       "id": "web-iams-museum-market",
@@ -291,7 +1857,7 @@
       "editorScore": 9,
       "judgeScore": 7,
       "firstSeen": "2026-08-29",
-      "servePos": 88
+      "servePos": 108
     },
     {
       "id": "web-iams-the-maker-market",
@@ -327,40 +1893,41 @@
       "editorScore": 9,
       "judgeScore": 7,
       "firstSeen": "2026-08-29",
-      "servePos": 81
+      "servePos": 100
     },
     {
-      "id": "web-iams-amsterdam-museum-festival",
-      "title": "Amsterdam Museum Festival",
-      "venue": "Diverse locaties in Amsterdam",
+      "id": "web-guide-iams-parafanalia-vintage-market",
+      "title": "Parafanalia Vintage Market",
+      "venue": "",
       "area": "",
-      "when": "Until Fri 11 Dec",
-      "category": "out",
-      "freshness": "weekend",
+      "when": "This weekend",
+      "category": "market",
+      "freshness": "always",
       "outdoor": true,
-      "kid": true,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a8ffac349087946d047e97b%2FBanner.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a8ffac349087946d047e97b%2FBanner.webp",
-      "blurb": "100-year celebration with daily workshops, tours and exhibitions. Kids treasure hunt at Amsterdam in Motion age 6–12.",
-      "why": "Museum-wide 100th anniversary with family activities",
+      "kid": false,
+      "price": "free",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1800%2F1qfcbt9nh4tq-paradiso-with-passing-tram.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.325&fpy=0.500&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1800%2F1qfcbt9nh4tq-paradiso-with-passing-tram.webp",
+      "blurb": "Bargain hunters, do not miss a pop-up flea market in one of Amsterdam’s most beloved music venues.",
+      "why": "In I amsterdam's weekend guide",
       "source": "I amsterdam · Your Little Black Book",
-      "link": "https://www.iamsterdam.com/uit/agenda/festivals/events/amsterdam-museum-festival",
+      "link": "https://www.paradiso.nl/en/program/parafanalia/2947758",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
       "verify": false,
+      "guide": "I amsterdam weekend guide",
       "buzz": 2,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
+        0.325,
         0.5
       ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-10-29",
-      "servePos": 110
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-11-30",
+      "servePos": 79
     },
     {
       "id": "web-iams-ligconcert-presents-lying-down-concert-at-the-maritime-museum",
@@ -394,73 +1961,9 @@
         0.6
       ],
       "editorScore": 10,
-      "judgeScore": 9,
-      "firstSeen": "2026-08-29",
-      "servePos": 65
-    },
-    {
-      "id": "web-lbb-tips-noordermarkt",
-      "title": "noordermarkt",
-      "venue": "Noordermarkt 1, Amsterdam",
-      "area": "",
-      "when": "Every Saturday",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "blurb": "Every Saturday, this is the place for your organic groceries, and on Mondays, you can shop for vintage, curiosities, and antiques.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book · I amsterdam",
-      "link": "https://www.yourlittleblackbook.me/en/beste-stands-lindengracht-noordermarkt/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "buzz": 2,
-      "imageWhy": "none",
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-09-10",
-      "servePos": 100
-    },
-    {
-      "id": "web-iams-chez-matisse",
-      "title": "Chez Matisse",
-      "venue": "H'ART Museum",
-      "area": "Amstel 51",
-      "when": "Until Sun 14 Feb",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ac38e9a17c93d0b8b31d748%2FMatisse_Hero.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ac38e9a17c93d0b8b31d748%2FMatisse_Hero.webp",
-      "blurb": "Rare Paris-loaned Matisse works with rare borrowings, examining artist's influence on Rothko, Picasso and contemporaries.",
-      "why": "Rarely-travelling masterpiece and modernist influence story",
-      "source": "I amsterdam · Your Little Black Book",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/chez-matisse",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "buzz": 2,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 8,
       "judgeScore": 8,
-      "firstSeen": "2026-09-28",
-      "servePos": 29
+      "firstSeen": "2026-08-29",
+      "servePos": 81
     },
     {
       "id": "web-iams-le-foodwalk-winter",
@@ -490,60 +1993,230 @@
         0.5,
         0.525
       ],
-      "editorScore": 7,
-      "judgeScore": 7,
+      "editorScore": 6,
+      "judgeScore": 6,
       "firstSeen": "2026-10-26",
-      "servePos": 108
+      "servePos": 136
     },
     {
-      "id": "web-iams-amsterdam-light-festival",
-      "title": "Amsterdam Light Festival",
-      "venue": "Diverse locaties / Various locations",
-      "area": "",
-      "when": "Until Sun 17 Jan",
+      "id": "web-iams-het-hoofd-van-een-druktemaker-mingus-kramer",
+      "title": "Het hoofd van een druktemaker Mingus Kramer",
+      "venue": "Frascati",
+      "area": "Nes 63",
+      "when": "Fri 4 – Sat 5 Dec",
+      "category": "stage",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "blurb": "Musical dive into creative chaos by Mingus Kramer & Frascati Producties.",
+      "why": "Theater premiere weekend",
+      "source": "I amsterdam · Frascati Theater",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/het-hoofd-van-een-druktemaker-mingus-kramer",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aff95bd9b0a57895bfe4afc%2FaHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI3N19vcmlnLnBuZw.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.315&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aff95bd9b0a57895bfe4afc%2FaHR0cHM6Ly93d3cuZnJhc2NhdGl0aGVhdGVyLm5sLy9jbXNfZmlsZXMvc3lzdGVtL2ltYWdlcy9pbWcyNTI3N19vcmlnLnBuZw.webp",
+      "buzz": 2,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.315
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-04",
+      "servePos": 7
+    },
+    {
+      "id": "web-iams-silence-74-sara-plusplus",
+      "title": "Silence #74: Sara Plusplus",
+      "venue": "Oude Kerk (Old Church)",
+      "area": "Oudekerksplein 23",
+      "when": "Fri 4 Dec · 08:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ac4dc441ca8877470b8f9d3%2Fphoto_Han-Jacobs_2.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ac4dc441ca8877470b8f9d3%2Fphoto_Han-Jacobs_2.webp",
+      "blurb": "About Sara Plusplus Sara Plusplus is an experimental electronic musician and producer. Her work combines trial and error, cut-up techniques and improvisation with pop structures such as melodic hooks…",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/concerts-and-music/concerts/silence-74-sara-plusplus",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5499999999999999
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 25
+    },
+    {
+      "id": "web-iams-japan-film-festival-amsterdam",
+      "title": "Japan Film Festival Amsterdam",
+      "venue": "Cinema The Pulse",
+      "area": "Hildegard von Bingenstraat 4",
+      "when": "Wed 2 – Sun 6 Dec",
       "category": "out",
-      "freshness": "always",
+      "freshness": "weekend",
       "outdoor": true,
       "kid": false,
       "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ae9b73467464de966397efc%2Ftheleapalflandscape1-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.400&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ae9b73467464de966397efc%2Ftheleapalflandscape1-cropped.webp",
-      "blurb": "General information Amsterdam Light Festival has been an annual tradition for over 12 years, illuminating the city during the darkest months of the year.",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ade2ff8ede7e1827fdb83e2%2FIamsterdam___.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.175&fpy=0.250&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ade2ff8ede7e1827fdb83e2%2FIamsterdam___.webp",
+      "blurb": "Discover Japan’s Next Generation of Cinema In collaboration with Tokyo University of the Arts, this film festival showcases distinctive works by emerging Japanese filmmakers, offering new perspectives…",
       "why": "On I amsterdam",
-      "source": "I amsterdam · Your Little Black Book",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/amsterdam-light-festival",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/japan-film-festival-amsterdam",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
       "verify": false,
-      "buzz": 2,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
-        0.4
+        0.175,
+        0.25
       ],
       "editorScore": 6,
       "judgeScore": 6,
-      "firstSeen": "2026-11-23",
-      "servePos": 95
+      "firstSeen": "2026-12-04",
+      "servePos": 119
     },
     {
-      "id": "web-iams-willem-de-kooning-lezing",
-      "title": "Willem de Kooning lezing",
-      "venue": "Rijksmuseum",
-      "area": "Museumstraat 1",
-      "when": "Until Fri 15 Jan",
+      "id": "web-iams-the-avalanches-dj-set-confidence-man-dj-set",
+      "title": "The Avalanches (DJ set) + Confidence Man (DJ set)",
+      "venue": "Tolhuistuin",
+      "area": "IJpromenade 2",
+      "when": "Fri 4 Dec · 19:30",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada996819db926b7745afcd%2FNaamloos-7.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada996819db926b7745afcd%2FNaamloos-7.webp",
+      "blurb": "About The Avalanches The Avalanches is an Australian electronic music group from Melbourne formed in 1997.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/concerts-and-music/concerts/the-avalanches-dj-set-confidence-man-dj-set",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.575,
+        0.5
+      ],
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-12-04",
+      "servePos": 14
+    },
+    {
+      "id": "web-iams-stout-x-zoet-boatparty-at-st-nicholass-eve-18",
+      "title": "Stout x Zoet: boatparty at St Nicholas’s Eve (18+)",
+      "venue": "Supper Cruise - Pier 14, De Ruyterkade",
+      "area": "De Ruyterkade",
+      "when": "Fri 4 – Sat 5 Dec",
+      "category": "drink",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6afb5a3278b32f90cfc5f8e7%2Fstout-zoet-iamsterdam-1800x1020.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.425&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6afb5a3278b32f90cfc5f8e7%2Fstout-zoet-iamsterdam-1800x1020.webp",
+      "blurb": "Collaboration between Undrgrnd, Undercore and Absolution Zero Stout x Zoet brings the well-known Sinterklaas question to the water: have you been good? Not as a theme night, but as a feeling.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing/stout-x-zoet-boatparty-at-st-nicholass-eve-18",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.425
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-11-30",
+      "servePos": 27
+    },
+    {
+      "id": "web-iams-lovng-room-live-music-night-at-cafe-de-muurbloem",
+      "title": "LOVNG ROOM: live music night at Café de Muurbloem",
+      "venue": "Café de Muurbloem",
+      "area": "Bloemgracht 170",
+      "when": "Thu 3 – Thu 10 Dec",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6b0ee1f27a89f4196df25fa5%2Fv__87_.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.400&fpy=0.350&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6b0ee1f27a89f4196df25fa5%2Fv__87_.webp",
+      "blurb": "An intimate evening with live music On 3 December, this is the programme at Café de Muurbloem. 20:00–20:40 J.A.D.E; 20:50–21:30 Githa Andoh you can buy tickets via this link On 10 December, you can…",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/concerts-and-music/concerts/lovng-room-live-music-night-at-cafe-de-muurbloem",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.4,
+        0.35
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-12-04",
+      "servePos": 33
+    },
+    {
+      "id": "web-iams-materialising-memories",
+      "title": "Materialising Memories",
+      "venue": "OSCAM",
+      "area": "Bijlmerplein 110-110",
+      "when": "Until Sat 27 Feb",
       "category": "art",
       "freshness": "always",
       "outdoor": false,
       "kid": false,
       "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ab384d57e54187d508b90ff%2F91f21cc6-c461-4288-9d86-4c7fca994280.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.450&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ab384d57e54187d508b90ff%2F91f21cc6-c461-4288-9d86-4c7fca994280.webp",
-      "blurb": "120 works tracing Dutch master's evolution to American modern art giant, emphasizing drawings in first Netherlands overview.",
-      "why": "Comprehensive Dutch artist retrospective spanning career",
-      "source": "I amsterdam · Your Little Black Book",
-      "link": "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/willem-de-kooning-lezing",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aa1119d5c8f415856d16e39%2FOscam_2-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.125&fpy=0.525&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aa1119d5c8f415856d16e39%2FOscam_2-cropped.webp",
+      "blurb": "About Agyemang Ghana-born and London-based, Agyemang is a visual artist, designer and founder of TSAU Studio. His practice explores how personal and collective histories can be carried through…",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/materialising-memories",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -552,788 +2225,47 @@
         "VOLATILE"
       ],
       "verify": false,
-      "buzz": 2,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
-        0.45
+        0.125,
+        0.525
       ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-13",
-      "servePos": 26
-    },
-    {
-      "id": "web-lbb-tips-bar-francois",
-      "title": "Bar François",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "A new wine bar opened on Douwes Dekkerstraat this week. Bar François is the place to be for natural wine and small plates, and it has a very cozy atmosphere.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.instagram.com/bar_francois/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
       "editorScore": 5,
       "judgeScore": 5,
-      "firstSeen": "2026-09-10",
-      "servePos": 55
+      "firstSeen": "2026-11-09",
+      "servePos": 74
     },
     {
-      "id": "web-lbb-tips-dinamo-pizza",
-      "title": "Dinamo Pizza",
-      "venue": "Elandsgracht 64, Amsterdam-Cent",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "For a good New York-style pizza slice, you can now also head to the Elandsgracht. At Dinamo Pizza, they bake pizzas measuring a whopping 50 centimeters, which…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://dinamopizza.com/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-10-29",
-      "servePos": 57
-    },
-    {
-      "id": "web-lbb-tips-sea-palace-cafe",
-      "title": "Sea Palace Café",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fseapalace.nl%2Fwp-content%2Fuploads%2F2020%2F03%2FSeaPalaceAmsterdam-evening-01.png&w=800&h=1200&fit=cover&a=focal&fpx=0.700&fpy=0.550&output=jpg&default=https%3A%2F%2Fseapalace.nl%2Fwp-content%2Fuploads%2F2020%2F03%2FSeaPalaceAmsterdam-evening-01.png",
-      "blurb": "New to the iconic Sea Palace on the Oosterdok: Sea Palace Café, a café and Chinese bakery run by the third generation of the But family.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.seapalace.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.7,
-        0.55
-      ],
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-09-28",
-      "servePos": 51
-    },
-    {
-      "id": "web-lbb-tips-party-on-sunday-sinterklaas-at-the-world-museum-",
-      "title": "Party on Sunday: Sinterklaas at the World Museum Amsterdam (6+)",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
+      "id": "web-iams-foodsteps-x-amsterdam-light-festival",
+      "title": "Foodsteps x Amsterdam Light Festival",
+      "venue": "Informatiepunt Amstel 1",
+      "area": "Amstel 1",
+      "when": "Until Sat 16 Jan",
       "category": "out",
       "freshness": "always",
       "outdoor": true,
-      "kid": true,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Famsterdam.wereldmuseum.nl%2Fsites%2Fdefault%2Ffiles%2Fsinterklaasje%2520bonne%2520bonne%2520bon%2520%25282%2529.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.350&output=jpg&default=https%3A%2F%2Famsterdam.wereldmuseum.nl%2Fsites%2Fdefault%2Ffiles%2Fsinterklaasje%2520bonne%2520bonne%2520bon%2520%25282%2529.jpeg",
-      "blurb": "The Sinterklaas program also starts this weekend at the World Museum Amsterdam! During Feest op zondag, children aged 6 and up will discover more about the…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://amsterdam.wereldmuseum.nl/nl/zien-en-doen/activiteiten/iedere-zondag-feest",
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada14bc19db926b7744f9d1%2FFoodsteps_ALF_.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.450&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada14bc19db926b7744f9d1%2FFoodsteps_ALF_.webp",
+      "blurb": "What you will taste and see During the Amsterdam Light Festival you can take a Foodsteps walk. This is a walk that you can follow yourself.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/foodsteps-x-amsterdam-light-festival",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
       "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.35
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-19",
-      "servePos": 91
-    },
-    {
-      "id": "web-lbb-tips-the-jollof-club",
-      "title": "The Jollof Club",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.kookboekhandel.com%2Fcdn%2Fshop%2Ffiles%2FNicolas-1.jpg%3Fv%3D1760095844%26width%3D1445&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.kookboekhandel.com%2Fcdn%2Fshop%2Ffiles%2FNicolas-1.jpg%3Fv%3D1760095844%26width%3D1445",
-      "blurb": "Great news for lovers of West African cuisine! The Jollof Club is finally getting a permanent location in Amsterdam.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.instagram.com/jollofclub/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "curated",
-      "imageFocal": [
-        0.5,
-        0.5499999999999999
-      ],
-      "editorScore": 10,
-      "judgeScore": 8,
-      "firstSeen": "2026-11-13",
-      "servePos": 4
-    },
-    {
-      "id": "web-lbb-tips-new-in-the-jordaan-capri-enoteca-e-cucina-opens",
-      "title": "New in the Jordaan: Capri Enoteca e Cucina opens!",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fenoteca-capri-amsterdam-4.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fenoteca-capri-amsterdam-4.jpg",
-      "blurb": "Great news for lovers of Italian cuisine! The team behind restaurant Toscanini is opening a new spot in the Jordaan this week: Capri Enoteca e Cucina.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/enoteca-capri-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-23",
-      "servePos": 16
-    },
-    {
-      "id": "web-lbb-tips-vermut-in-oud-west",
-      "title": "Vermut in Oud-West",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "The Jan Pieter Heijestraat has gained another great spot. At Vermut, you can enjoy sitting on the terrace or inside the warm interior.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-09-10",
-      "servePos": 59
-    },
-    {
-      "id": "web-lbb-tips-vin-fou-in-oud-west",
-      "title": "Vin Fou in Oud-West",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "New on Jan Pieter Heijestraat: Vin Fou , the new French restaurant and bistro by Angelo Kremmydas, whom you also know from Gitane and Massalia.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/vinfou-website",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-09-28",
-      "servePos": 61
-    },
-    {
-      "id": "web-lbb-tips-gastropub-t-lemmeke",
-      "title": "gastropub 't Lemmeke",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F07%2Fbeste-nieuwe-restaurants-amsterdam-2026-update.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F07%2Fbeste-nieuwe-restaurants-amsterdam-2026-update.jpg",
-      "blurb": "Amsterdam has a new favorite. Behind 't Lemmeke is the same team as behind Wijmpje Beukers, Schotsheuvel, and De Zingende Zwaan, but this time it is all about…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/lemmeke-info",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
       "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
-        0.6
-      ],
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-10-05",
-      "servePos": 43
-    },
-    {
-      "id": "web-lbb-tips-kiseki-sake-bar-food",
-      "title": "KISEKI Sake Bar & Food",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fkisekiamsterdam.nl%2Fkka%2Fwp-content%2Fuploads%2F2026%2F06%2FKakunin-1.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fkisekiamsterdam.nl%2Fkka%2Fwp-content%2Fuploads%2F2026%2F06%2FKakunin-1.webp",
-      "blurb": "New in the Helmersbuurt: KISEKI Sake Bar & Food, a cozy Japanese sake bar where you can also enjoy a great meal.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://kisekiamsterdam.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-09-05",
-      "servePos": 30
-    },
-    {
-      "id": "web-lbb-tips-new-food-hall-kade-noord",
-      "title": "new food hall Kade Noord",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fkade-noord.yourhospitalitywebsite.com%2Fupload%2Fheading%2Fhome-2000x1000_2.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fkade-noord.yourhospitalitywebsite.com%2Fupload%2Fheading%2Fhome-2000x1000_2.webp",
-      "blurb": "There is a new hospitality spot by the water in Amsterdam North! Kade Noord is a new venue spanning a whopping 1.000 m².",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://kade-noord.com/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-16",
-      "servePos": 23
-    },
-    {
-      "id": "web-lbb-tips-cabinet-festive-edition",
-      "title": "CABINET festive edition",
-      "venue": "Centrale Markthal, Jan van Galenstraat 4, Amsterdam-West <st",
-      "area": "",
-      "when": "Sat 12 Dec – Sun 13 Dec",
-      "category": "market",
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "blurb": "After the October edition, CABINET returns to the Centrale Markthal in December for a special festive edition.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://centralemarkthal.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-10-05",
-      "servePos": 118
-    },
-    {
-      "id": "web-lbb-tips-polish-apple-pie-at-krush",
-      "title": "Polish apple pie at Krush",
-      "venue": "Jacob van Lennepstraat 60, Amsterdam-West",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "A new tip for everyone who loves apple pie! At Krush on Jacob van Lennepstraat, it's all about szarlotka, the Polish version of apple pie.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-11-13",
-      "servePos": 53
-    },
-    {
-      "id": "web-lbb-tips-art-design-vintage-market",
-      "title": "Art, Design & Vintage Market",
-      "venue": "De Hallen Amsterdam, Hannie Dankbaarpassage 47, Amsterdam-We",
-      "area": "",
-      "when": "This weekend",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fcdn.prod.website-files.com%2F686e63afec9cfa367eaa1fb8%2F6b098f089bbc391db0b46e3d_The%2520Maker%2520Market%2520-%2520Oase_098.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fcdn.prod.website-files.com%2F686e63afec9cfa367eaa1fb8%2F6b098f089bbc391db0b46e3d_The%2520Maker%2520Market%2520-%2520Oase_098.jpg",
-      "blurb": "The Art, Design & Vintage Market will return to the Passage of De Hallen several times in the coming months.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.dehallen-amsterdam.nl/agenda",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-10-05",
-      "servePos": 98
-    },
-    {
-      "id": "web-lbb-tips-javaplein-vintage-market",
-      "title": "Javaplein Vintage Market",
-      "venue": "Javaplein, Amsterdam East <strong>",
-      "area": "",
-      "when": "Sat 12 Dec",
-      "category": "market",
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fvintagemarktamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F02%2Fposter-zonder-datum-e1744733007633.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fvintagemarktamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F02%2Fposter-zonder-datum-e1744733007633.jpg",
-      "blurb": "A Vintage Market is scheduled to take place on Javaplein again in December. It is a market where you can browse through second-hand clothing, vintage finds…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://vintagemarktamsterdam.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-09-10",
-      "servePos": 117
-    },
-    {
-      "id": "web-lbb-tips-outdoor-market-noordoogst",
-      "title": "Outdoor Market NoordOogst",
-      "venue": "NoordOogst, Meteorenweg 272-280, Amsterdam-Noord",
-      "area": "",
-      "when": "This weekend",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "blurb": "An outdoor market is held on the green grounds of NoordOogst every first Saturday of the month.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-10-05",
-      "servePos": 109
-    },
-    {
-      "id": "web-lbb-tips-afternoon-tea-at-mandarin-oriental-conservatory",
-      "title": "Afternoon Tea at Mandarin Oriental Conservatory",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "In the mood to catch up properly over Afternoon Tea? At Mandarin Oriental Conservatorium, Amsterdam, you can join us for Notes of Summer from Thursday through…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/Weekend-guide-MO-afternoon-tea",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-09-10",
-      "servePos": 63
-    },
-    {
-      "id": "web-lbb-tips-bistro-de-fles-on-the-prinsengracht",
-      "title": "Bistro de Fles on the Prinsengracht",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F396d30_87ce559441a0450da83090668454043b~mv2.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.700&fpy=0.500&output=jpg&default=https%3A%2F%2Fstatic.wixstatic.com%2Fmedia%2F396d30_87ce559441a0450da83090668454043b~mv2.jpg",
-      "blurb": "New on the Prinsengracht: Bistro de Fles, an atmospheric bistro in the basement with a dark, warm interior and a strong focus on wine and good food.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://bistrodefles.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.7,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-09-17",
-      "servePos": 32
-    },
-    {
-      "id": "web-lbb-tips-cafe-pietertje-opens-in-westerpark",
-      "title": "Café Pietertje opens in Westerpark",
-      "venue": "Café Pietertje, Van Limburg Stirumplein 4-6, Amsterdam-West",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "A new café is opening in the Staatsliedenbuurt! Next to Piet de Gruyter, there is now Café Pietertje on Van Limburg Stirumplein.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.instagram.com/pietdegruyter/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-13",
-      "servePos": 45
-    },
-    {
-      "id": "web-lbb-tips-elan-the-new-restaurant-from-the-team-behind-rou",
-      "title": "Élan, the new restaurant from the team behind Roux",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Felanamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Felan-team-amsterdam-1-1.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Felanamsterdam.nl%2Fwp-content%2Fuploads%2F2026%2F10%2Felan-team-amsterdam-1-1.webp",
-      "blurb": "A new restaurant opening in De Pijp to add to your list! Élan has opened on Frans Halsstraat, the new restaurant by Roos Bierhoff and Allon Niesen, whom you…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://elanamsterdam.nl/elan/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
-        0.6
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-23",
-      "servePos": 10
-    },
-    {
-      "id": "web-lbb-tips-spin-listening-bar-pool-cafe-in-oud-west",
-      "title": "SPIN. Listening Bar & Pool Café in Oud-West",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F69df684f5ca4704e1d21424b%2F4d69324a-d19f-43e5-b33c-d0bac33e41d9%2Fspin-bar-amsterdam-hi-fi-listening-pool-header-home.jpg%3Fformat%3D2500w&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F69df684f5ca4704e1d21424b%2F4d69324a-d19f-43e5-b33c-d0bac33e41d9%2Fspin-bar-amsterdam-hi-fi-listening-pool-header-home.jpg%3Fformat%3D2500w",
-      "blurb": "New to the spot where Panache used to be on Ten Katestraat is SPIN., a hi-fi listening bar and pool café where music, food, cocktails, and pool come together.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.spin-bar.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "event-page",
-      "imageFocal": [
         0.575,
-        0.5
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-09-17",
-      "servePos": 27
-    },
-    {
-      "id": "web-lbb-tips-the-salon-of-the-team-behind-de-tros",
-      "title": "The Salon of the team behind De Tros",
-      "venue": "De Salon, Witte de Wi",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "A new restaurant to add to your list! You can now find De Salon on Witte de Withstraat, the new establishment from the team behind Buurtcafé De Tros.",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/weekendtips-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-13",
-      "servePos": 47
-    },
-    {
-      "id": "web-lbb-tips-wils-cafe-opens-on-the-weesperzijde",
-      "title": "Wils Café opens on the Weesperzijde",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "A new address to add to your list! Wils Café is now open on Weesperzijde. Chef Joris Bijdendijk's new establishment has the character of a French bistro, but…",
-      "why": "One of LBB's weekend tips",
-      "source": "Your Little Black Book",
-      "link": "https://www.instagram.com/p/Dfgp_tEN4Ea/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-13",
-      "servePos": 49
-    },
-    {
-      "id": "llm-your-little-black-book-christmas-markets-in-amsterdam",
-      "title": "Christmas Markets in Amsterdam",
-      "venue": "Various locations",
-      "area": "Amsterdam",
-      "when": "Sat 5 – Sun 6 Dec (through season)",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": true,
-      "price": "free",
-      "blurb": "Festive markets across the city selling crafts, gifts, food, and mulled wine. Amsterdam's 16 best Christmas markets for seasonal shopping.",
-      "why": "Seasonal; full weekend schedule available",
-      "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F09%2Fleuke-kerstmarkt-amsterdam-kerstmarkt-IMG_5964.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.450&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F09%2Fleuke-kerstmarkt-amsterdam-kerstmarkt-IMG_5964.jpg",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": true,
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.5,
         0.45
       ],
       "editorScore": 5,
       "judgeScore": 5,
-      "firstSeen": "2026-11-26",
-      "servePos": 96
+      "firstSeen": "2026-11-28",
+      "servePos": 134
     },
     {
       "id": "web-iams-kehlani",
@@ -1346,9 +2278,9 @@
       "outdoor": false,
       "kid": false,
       "price": "ticketed",
-      "blurb": "R&B/pop singer Kehlani performs at Amsterdam's major arena venue for a Sunday show.",
-      "why": "Major artist, arena concert",
-      "source": "I amsterdam · Mojo · Concert calendar",
+      "blurb": "Grammy-nominated R&B/pop artist performs at Amsterdam's main arena venue.",
+      "why": "Major artist, premium venue",
+      "source": "I amsterdam · AmsterdamTips.com",
       "link": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/kehlani",
       "weatherFit": [
         "HOT",
@@ -1359,7 +2291,7 @@
       ],
       "verify": false,
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a71fac667daef098639bba2%2FKehlani1.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.525&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a71fac667daef098639bba2%2FKehlani1.webp",
-      "buzz": 3,
+      "buzz": 2,
       "imageWhy": "organiser",
       "imageFocal": [
         0.525,
@@ -1368,94 +2300,24 @@
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-11-30",
-      "servePos": 5
+      "servePos": 10
     },
     {
-      "id": "web-iams-syml-and-metropole-orkest",
-      "title": "Syml & Metropole Orkest",
-      "venue": "Koninklijk Theater Carré",
-      "area": "Amstel 115-125",
-      "when": "Fri 4 Dec · 20:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "blurb": "Indie pop meets orchestral arrangement: American singer SYML with the Metropole Orkest conducting elegant, minimalist arrangements.",
-      "why": "Sold out at some venues, genre-crossing collaboration",
-      "source": "I amsterdam · Carré · Podiuminfo",
-      "link": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/syml-and-metropole-orkest",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69c5ca2354e55f1b216fce02%2Fimage.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.475&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69c5ca2354e55f1b216fce02%2Fimage.webp",
-      "buzz": 3,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.475,
-        0.5
-      ],
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-30",
-      "servePos": 1
-    },
-    {
-      "id": "web-iams-mahler-4-met-karina-canellakis",
-      "title": "Mahler 4 met Karina Canellakis",
-      "venue": "The Royal Concertgebouw Amsterdam",
-      "area": "Concertgebouwplein 10",
-      "when": "Sun 6 Dec · 11:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "blurb": "Mahler's Symphony No. 4 in G conducted by Karina Canellakis at the world-renowned concert hall.",
-      "why": "Classical masterpiece, intimate morning concert",
-      "source": "I amsterdam · Concertgebouw",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/concerts-and-music/concerts/mahler-4-met-karina-canellakis",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F64f1f687678e2d7f2ac9c964%2FKarina-Canellakis-_C2_A9-Eduardus-Lee.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.550&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F64f1f687678e2d7f2ac9c964%2FKarina-Canellakis-_C2_A9-Eduardus-Lee.webp",
-      "buzz": 2,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.575,
-        0.5499999999999999
-      ],
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-30",
-      "servePos": 11
-    },
-    {
-      "id": "web-iams-ice-rink-at-museumplein",
-      "title": "Ice Rink at Museumplein",
-      "venue": "Museumplein",
-      "area": "Museumplein -",
-      "when": "Until Sat 16 Jan",
+      "id": "web-iams-pure-markt",
+      "title": "Pure Markt",
+      "venue": "Diverse locaties/various locations",
+      "area": "Dam",
+      "when": "Until Sun 20 Dec",
       "category": "out",
-      "freshness": "always",
+      "freshness": "weekend",
       "outdoor": true,
       "kid": false,
       "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F670e5eebaa502822e79d9ed6%2FIJsbaan_Museumplein_-_David_Stegenga.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F670e5eebaa502822e79d9ed6%2FIJsbaan_Museumplein_-_David_Stegenga.webp",
-      "blurb": "A small piece of cultural heritage The ice rink is a firm winter tradition, well-attended every year by young and old.",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6307671aa418187479f0726d%2FPureMarkt-1800x1020.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6307671aa418187479f0726d%2FPureMarkt-1800x1020.webp",
+      "blurb": "Outing for the whole family Get your groceries for home, take a seat on one of the terraces to taste the offer in one of the most beautiful parks in Amsterdam, and enjoy the live music or take a ride…",
       "why": "On I amsterdam",
-      "source": "I amsterdam · Schaatsbaan Museumplein official · Your Little Black Book",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/ice-rink-at-museumplein",
+      "source": "I amsterdam · Maps · Your Little Black Book",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/pure-markt",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1466,46 +2328,45 @@
       "imageWhy": "organiser",
       "imageFocal": [
         0.5,
-        0.6
+        0.5
       ],
-      "editorScore": 5,
+      "editorScore": 7,
       "judgeScore": 5,
-      "firstSeen": "2026-11-23",
-      "servePos": 93
+      "firstSeen": "2026-08-29",
+      "servePos": 137
     },
     {
-      "id": "web-i-amsterdam-restaurant-motief-test-dinners",
-      "title": "Restaurant Motief | Test Dinners",
-      "venue": "Van Gendt Hallen",
-      "area": "Amsterdam Oost",
-      "when": "Sat & Sun 5–6 Dec · 19:00",
-      "category": "eat",
+      "id": "web-iams-everyday-blues-the-films-of-charles-burnett",
+      "title": "Everyday Blues – The films of Charles Burnett",
+      "venue": "Eye",
+      "area": "IJpromenade 1",
+      "when": "Until Wed 16 Dec",
+      "category": "out",
       "freshness": "weekend",
-      "outdoor": false,
+      "outdoor": true,
       "kid": false,
-      "price": "€–€€€",
-      "blurb": "Chef Bram de Kanter's test dinners at Van Gendt Hallen; culinary showpiece before formal opening.",
-      "why": "New chef de Kas's debut venue",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/zien-en-doen/eten-en-drinken/nieuwe-restaurants-en-cafes",
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ad73d2d19db926b773f0ab6%2FMyBrothersWedding_1800x1020.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.300&fpy=0.550&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ad73d2d19db926b773f0ab6%2FMyBrothersWedding_1800x1020.webp",
+      "blurb": "On the shelf for years Charles Burnett was a prominent face of the L.A. Rebellion, a group of Black filmmakers at the UCLA film school.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam · Eye Filmmuseum",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/everyday-blues-the-films-of-charles-burnett",
       "weatherFit": [
         "HOT",
         "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
+        "COOL"
       ],
-      "verify": true,
-      "imageWhy": "event-page",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2F6906i75g7r8y%2Fw_1368%2Ch_775%2Fvolare.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2F6906i75g7r8y%2Fw_1368%2Ch_775%2Fvolare.webp",
+      "verify": false,
+      "buzz": 2,
+      "imageWhy": "organiser",
       "imageFocal": [
-        0.5,
-        0.5
+        0.3,
+        0.55
       ],
-      "editorScore": 8,
-      "judgeScore": 8,
-      "firstSeen": "2026-11-19",
-      "servePos": 8
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-11-13",
+      "servePos": 135
     },
     {
       "id": "web-guide-iams-radion-reunie-aura-orphic",
@@ -1540,7 +2401,7 @@
       "editorScore": 6,
       "judgeScore": 6,
       "firstSeen": "2026-11-30",
-      "servePos": 19
+      "servePos": 16
     },
     {
       "id": "web-guide-iams-baile-trama",
@@ -1572,10 +2433,10 @@
         0.5,
         0.5
       ],
-      "editorScore": 3,
-      "judgeScore": 3,
+      "editorScore": 4,
+      "judgeScore": 4,
       "firstSeen": "2026-11-30",
-      "servePos": 15
+      "servePos": 4
     },
     {
       "id": "web-iams-worakls",
@@ -1609,40 +2470,7 @@
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-11-30",
-      "servePos": 12
-    },
-    {
-      "id": "web-guide-iams-print-buddies-market",
-      "title": "Print Buddies Market",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.themakermarket.nl%2Fassets%2Fairtable%2FatticvuKEPAmpAdFX-sf0.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.750&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.themakermarket.nl%2Fassets%2Fairtable%2FatticvuKEPAmpAdFX-sf0.jpg",
-      "blurb": "If you love prints and illustrations, this market at the town hall at Waterlooplein is for you.",
-      "why": "In I amsterdam's weekend guide",
-      "source": "I amsterdam",
-      "link": "https://www.themakermarket.nl/markten/amsterdam-amstel1-december-2026",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "I amsterdam weekend guide",
-      "imageWhy": "event-page",
-      "imageFocal": [
-        0.75,
-        0.525
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-30",
-      "servePos": 85
+      "servePos": 29
     },
     {
       "id": "web-guide-iams-right-about-now-festival",
@@ -1655,7 +2483,7 @@
       "outdoor": true,
       "kid": true,
       "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6357c47a355df609fd259a90%2Ff3bb5a8a-a3c9-4890-8dba-bbb6e62b64fd%2FRan%2Bfest%2Buitsnede%2B3.png%3Fformat%3D2500w&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.700&output=jpg&default=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6357c47a355df609fd259a90%2Ff3bb5a8a-a3c9-4890-8dba-bbb6e62b64fd%2FRan%2Bfest%2Buitsnede%2B3.png%3Fformat%3D2500w",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6357c47a355df609fd259a90%2Ff3bb5a8a-a3c9-4890-8dba-bbb6e62b64fd%2FRan%2Bfest%2Buitsnede%2B3.png&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.700&output=jpg&default=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F6357c47a355df609fd259a90%2Ff3bb5a8a-a3c9-4890-8dba-bbb6e62b64fd%2FRan%2Bfest%2Buitsnede%2B3.png",
       "blurb": "Going strong for over 10 years now, Right About Now brings together every artistic discipline for four days, all of which is interpreted through the lens of…",
       "why": "In I amsterdam's weekend guide",
       "source": "I amsterdam",
@@ -1675,40 +2503,7 @@
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-11-30",
-      "servePos": 89
-    },
-    {
-      "id": "web-guide-iams-parafanalia-vintage-market",
-      "title": "Parafanalia Vintage Market",
-      "venue": "",
-      "area": "",
-      "when": "This weekend",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": false,
-      "price": "free",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1800%2F1qfcbt9nh4tq-paradiso-with-passing-tram.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.325&fpy=0.500&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2Fw_1800%2F1qfcbt9nh4tq-paradiso-with-passing-tram.webp",
-      "blurb": "Bargain hunters, do not miss a pop-up flea market in one of Amsterdam’s most beloved music venues.",
-      "why": "In I amsterdam's weekend guide",
-      "source": "I amsterdam",
-      "link": "https://www.paradiso.nl/en/program/parafanalia/2947758",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "I amsterdam weekend guide",
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.325,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-30",
-      "servePos": 90
+      "servePos": 121
     },
     {
       "id": "web-guide-iams-oscam-children-s-museum-directors-present-kinder",
@@ -1736,7 +2531,7 @@
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-11-30",
-      "servePos": 86
+      "servePos": 111
     },
     {
       "id": "web-guide-iams-sara-plusplus-morning-concert-at-oude-kerk",
@@ -1766,7 +2561,7 @@
       "editorScore": 6,
       "judgeScore": 6,
       "firstSeen": "2026-11-30",
-      "servePos": 17
+      "servePos": 12
     },
     {
       "id": "web-guide-iams-vintage-markt-haarlem-the-vintage-treasure-markt",
@@ -1796,143 +2591,10 @@
         0.55,
         0.625
       ],
-      "editorScore": 4,
-      "judgeScore": 4,
+      "editorScore": 3,
+      "judgeScore": 3,
       "firstSeen": "2026-11-30",
-      "servePos": 83
-    },
-    {
-      "id": "web-iams-bezoek-de-pakjesboot-in-weesp",
-      "title": "Visit the Pakjesboot in Weesp",
-      "venue": "Café 't Helletje",
-      "area": "Weesp",
-      "when": "Thu 3 – Sat 5 Dec",
-      "category": "out",
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": true,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2F14lz24dkyxgy%2Fw_1800%2Fimg36512-1-40530182.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2F14lz24dkyxgy%2Fw_1800%2Fimg36512-1-40530182.webp",
-      "blurb": "What better time to explore Sinterklaas’ Pakjesboot than the Pakjesavond weekend? The wondrous steamboat awaits in Weesp right next to Café ’t Helletje, and…",
-      "why": "In I amsterdam's weekend guide",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/bezoek-de-pakjesboot-in-weesp",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "guide": "I amsterdam weekend guide",
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-30",
-      "servePos": 67
-    },
-    {
-      "id": "web-iams-alma-del-sur-tango-kunst-en-muziek",
-      "title": "Alma del Sur – tango, kunst en muziek",
-      "venue": "Willem de Zwijgerkerk",
-      "area": "Olympiaweg 14",
-      "when": "Until Sun 20 Dec",
-      "category": "out",
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6accb6fd72df72cba014e923%2Falma_del_sur_iamsterdam_foto.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6accb6fd72df72cba014e923%2Falma_del_sur_iamsterdam_foto.webp",
-      "blurb": "What can you expect? You start with a free beginner's lesson from 17:00 to 18:00, which also gives you free access to the salon. From 18:00 to 19:00 there is a lecture or workshop.",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/alma-del-sur-tango-kunst-en-muziek",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.55
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-10-19",
-      "servePos": 115
-    },
-    {
-      "id": "web-iams-amsterdub-weekender-by-king-shiloh-soundsystem",
-      "title": "Amsterdub Weekender by King shiloh soundsystem",
-      "venue": "Lofi Amsterdam",
-      "area": "Basisweg 63",
-      "when": "Fri 4 – Sun 6 Dec",
-      "category": "drink",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6af87f4ee1c960f453e95d78%2Fking_shiloh.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6af87f4ee1c960f453e95d78%2Fking_shiloh.webp",
-      "blurb": "Amsterdub Weekender by King shiloh soundsystem",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing/amsterdub-weekender-by-king-shiloh-soundsystem",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-11-30",
-      "servePos": 6
-    },
-    {
-      "id": "web-iams-het-gerestaureerde-topstuk-de-kruisafneming-ca-1530",
-      "title": "Het gerestaureerde topstuk De kruisafneming (Ca. 1530)",
-      "venue": "Museum Ons’ Lieve Heer op Solder",
-      "area": "Oudezijds Voorburgwal 38",
-      "when": "Until Thu 31 Dec",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a98149bfc761f1e3d9d57e3%2FDSC00587-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a98149bfc761f1e3d9d57e3%2FDSC00587-cropped.webp",
-      "blurb": "A permanent spot The triptych has a permanent place in the former Catholic clandestine church. It has hung there continuously for nearly a century and a half, until decades of use left their mark.",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/het-gerestaureerde-topstuk-de-kruisafneming-ca-1530",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-02",
-      "servePos": 64
+      "servePos": 102
     },
     {
       "id": "web-iams-kaboom-x-melkweg-cinema",
@@ -1964,7 +2626,40 @@
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-08-29",
-      "servePos": 116
+      "servePos": 139
+    },
+    {
+      "id": "web-iams-bezoek-de-pakjesboot-in-weesp",
+      "title": "Visit the Pakjesboot in Weesp",
+      "venue": "Café 't Helletje",
+      "area": "Weesp",
+      "when": "Thu 3 – Sat 5 Dec",
+      "category": "out",
+      "freshness": "weekend",
+      "outdoor": true,
+      "kid": true,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2F14lz24dkyxgy%2Fw_1800%2Fimg36512-1-40530182.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2F14lz24dkyxgy%2Fw_1800%2Fimg36512-1-40530182.webp",
+      "blurb": "What better time to explore Sinterklaas’ Pakjesboot than the Pakjesavond weekend? The wondrous steamboat awaits in Weesp right next to Café ’t Helletje, and…",
+      "why": "In I amsterdam's weekend guide",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/uit/agenda/voorstellingen/theater-en-podiumkunsten/bezoek-de-pakjesboot-in-weesp",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "verify": false,
+      "guide": "I amsterdam weekend guide",
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-11-30",
+      "servePos": 105
     },
     {
       "id": "web-iams-de-roode-remise-singing-session",
@@ -1998,7 +2693,41 @@
       "editorScore": 9,
       "judgeScore": 7,
       "firstSeen": "2026-08-29",
-      "servePos": 87
+      "servePos": 106
+    },
+    {
+      "id": "web-iams-amsterdub-weekender-by-king-shiloh-soundsystem",
+      "title": "Amsterdub Weekender by King shiloh soundsystem",
+      "venue": "Lofi Amsterdam",
+      "area": "Basisweg 63",
+      "when": "Fri 4 – Sun 6 Dec",
+      "category": "drink",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6af87f4ee1c960f453e95d78%2Fking_shiloh.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6af87f4ee1c960f453e95d78%2Fking_shiloh.webp",
+      "blurb": "Amsterdub Weekender by King shiloh soundsystem",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing/amsterdub-weekender-by-king-shiloh-soundsystem",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-11-30",
+      "servePos": 23
     },
     {
       "id": "web-scout-hailun-ma-hometown",
@@ -2032,7 +2761,41 @@
       "editorScore": 7,
       "judgeScore": 7,
       "firstSeen": "2026-09-14",
-      "servePos": 54
+      "servePos": 70
+    },
+    {
+      "id": "web-iams-straat-collectie",
+      "title": "STRAAT Collectie",
+      "venue": "STRAAT Museum – Street art en graffiti in Amsterdam",
+      "area": "NDSM-plein 1",
+      "when": "Until Sun 31 Jan",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69722aa2f8ac733b5bd29a0d%2Fiamsterdam_5.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69722aa2f8ac733b5bd29a0d%2Fiamsterdam_5.webp",
+      "blurb": "Museum for street art and graffiti We focus on curating a collection that truly reflects the international street art movement.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/straat-collectie",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 5,
+      "judgeScore": 3,
+      "firstSeen": "2026-09-03",
+      "servePos": 76
     },
     {
       "id": "web-iams-queer-amsterdam-the-pink-city",
@@ -2066,7 +2829,7 @@
       "editorScore": 10,
       "judgeScore": 9,
       "firstSeen": "2026-10-26",
-      "servePos": 48
+      "servePos": 66
     },
     {
       "id": "web-iams-exhibition-worn-in-the-rijksmuseum",
@@ -2097,10 +2860,147 @@
         0.5,
         0.5
       ],
-      "editorScore": 7,
-      "judgeScore": 5,
+      "editorScore": 8,
+      "judgeScore": 6,
       "firstSeen": "2026-08-29",
-      "servePos": 56
+      "servePos": 68
+    },
+    {
+      "id": "web-iams-het-gerestaureerde-topstuk-de-kruisafneming-ca-1530",
+      "title": "Het gerestaureerde topstuk De kruisafneming (Ca. 1530)",
+      "venue": "Museum Ons’ Lieve Heer op Solder",
+      "area": "Oudezijds Voorburgwal 38",
+      "when": "Until Thu 31 Dec",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a98149bfc761f1e3d9d57e3%2FDSC00587-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a98149bfc761f1e3d9d57e3%2FDSC00587-cropped.webp",
+      "blurb": "A permanent spot The triptych has a permanent place in the former Catholic clandestine church. It has hung there continuously for nearly a century and a half, until decades of use left their mark.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/het-gerestaureerde-topstuk-de-kruisafneming-ca-1530",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-11-02",
+      "servePos": 78
+    },
+    {
+      "id": "web-ra-2572502",
+      "title": "Sam Alfred (all night)",
+      "venue": "Shelter Amsterdam",
+      "area": "",
+      "when": "Fri 4 Dec · 23:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F63bd50a13c24a98dbfb6f7c00fc815d78a108bd5.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.625&fpy=0.450&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F63bd50a13c24a98dbfb6f7c00fc815d78a108bd5.jpg",
+      "blurb": "Club night at Shelter Amsterdam.",
+      "why": "455 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2572502",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 455,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.625,
+        0.45
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-11-30",
+      "servePos": 5
+    },
+    {
+      "id": "web-ra-2573486",
+      "title": "PIV PRESENTS: Octave One",
+      "venue": "Bajes Amsterdam",
+      "area": "",
+      "when": "Fri 4 Dec · 23:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F2a00e3188d6f8d2c33ece00f813d9f3cad0d74be.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.475&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F2a00e3188d6f8d2c33ece00f813d9f3cad0d74be.jpg",
+      "blurb": "Octave One, Anil Aras, Emvae, Moxes and more at Bajes Amsterdam.",
+      "why": "111 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2573486",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 111,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.475
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "firstSeen": "2026-11-30",
+      "servePos": 8
+    },
+    {
+      "id": "web-ra-2583096",
+      "title": "Kult Funktion",
+      "venue": "BRET",
+      "area": "",
+      "when": "Fri 4 Dec · 22:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2Fdd351133bea3180ea9709004fa096953b6567943.png&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.675&output=jpg&default=https%3A%2F%2Fimages.ra.co%2Fdd351133bea3180ea9709004fa096953b6567943.png",
+      "blurb": "Juliana X, Carlos Valdes, Polli Panda, Cliffie Square and more at BRET.",
+      "why": "On Resident Advisor",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2583096",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 9,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.675
+      ],
+      "editorScore": 5,
+      "judgeScore": 5,
+      "buzz": 1,
+      "firstSeen": "2026-11-30",
+      "servePos": 18
     },
     {
       "id": "web-ra-2538617",
@@ -2115,7 +3015,7 @@
       "price": "",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F7b31647603013b0f5f12ee3683f006545b4ab287.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.475&fpy=0.450&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F7b31647603013b0f5f12ee3683f006545b4ab287.jpg",
       "blurb": "King Shiloh, Ital Power at Lofi.",
-      "why": "214 going on RA",
+      "why": "327 going on RA",
       "source": "Resident Advisor",
       "link": "https://ra.co/events/2538617",
       "weatherFit": [
@@ -2125,153 +3025,16 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 214,
-      "buzz": 1,
+      "popularity": 327,
       "imageWhy": "organiser",
       "imageFocal": [
         0.475,
         0.45
       ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-30",
-      "servePos": 9
-    },
-    {
-      "id": "web-ra-2559765",
-      "title": "Toy Tonics",
-      "venue": "SISSI'S Amsterdam",
-      "area": "",
-      "when": "Fri 4 Dec · 23:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F5ab9861897b8709dd90f44671add7d78eb9e27d6.png&w=800&h=1200&fit=cover&a=focal&fpx=0.600&fpy=0.450&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F5ab9861897b8709dd90f44671add7d78eb9e27d6.png",
-      "blurb": "Stump Valley at SISSI'S Amsterdam.",
-      "why": "364 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2559765",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 364,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.6,
-        0.45
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-30",
-      "servePos": 7
-    },
-    {
-      "id": "web-ra-2572533",
-      "title": "Hot Since 82, Juliana X, Kim April",
-      "venue": "Shelter Amsterdam",
-      "area": "",
-      "when": "Sat 5 Dec · 23:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F2855d8aef9d5b977be57a626a9a224b09ef03db0.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.250&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F2855d8aef9d5b977be57a626a9a224b09ef03db0.jpg",
-      "blurb": "Seor, Kim April, Hot Since 82, Juliana X and more at Shelter Amsterdam.",
-      "why": "387 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2572533",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 387,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.25
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-11-30",
-      "servePos": 13
-    },
-    {
-      "id": "web-ra-2575808",
-      "title": "Phono Club with Mr. Scruff (6 hours)",
-      "venue": "Doka",
-      "area": "",
-      "when": "Sat 5 Dec · 20:30",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2Fe4063af029bfe03fc6607bb30480d083c3ab7016.png&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.190&output=jpg&default=https%3A%2F%2Fimages.ra.co%2Fe4063af029bfe03fc6607bb30480d083c3ab7016.png",
-      "blurb": "Mr Scruff, Lil Lawaw at Doka.",
-      "why": "192 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2575808",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 192,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.19
-      ],
       "editorScore": 7,
       "judgeScore": 7,
       "firstSeen": "2026-11-30",
-      "servePos": 3
-    },
-    {
-      "id": "llm-stedelijk-adam-pendleton-some-wild-kind-of-language",
-      "title": "Adam Pendleton: Some Wild Kind of Language",
-      "venue": "Stedelijk Museum Amsterdam",
-      "area": "Museumplein",
-      "when": "Sat 5 & Sun 6 Dec · 10:00–18:00",
-      "category": "art",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "€22.50",
-      "blurb": "Conceptual language-based work exploring typography, abstraction, and meaning-making. Closes January 17.",
-      "why": "Intellectual depth; still on view this weekend",
-      "source": "Stedelijk",
-      "link": "https://www.stedelijk.nl/en/exhibitions",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F61%2FDe_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg%2F1280px-De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.625&fpy=0.500&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F61%2FDe_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg%2F1280px-De_nieuwe_vleugel_van_het_Stedelijk_Museum_Amsterdam.jpg",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "venue",
-      "imageFocal": [
-        0.625,
-        0.5
-      ],
-      "editorScore": 7,
-      "judgeScore": 7,
-      "firstSeen": "2026-10-15",
-      "servePos": 20
+      "servePos": 2
     },
     {
       "venue": "Eye Filmmuseum",
@@ -2306,7 +3069,7 @@
       "editorScore": 4,
       "judgeScore": 2,
       "firstSeen": "2026-10-02",
-      "servePos": 66
+      "servePos": 80
     },
     {
       "venue": "Eye Filmmuseum",
@@ -2338,111 +3101,10 @@
         0.525,
         0.5499999999999999
       ],
-      "editorScore": 8,
-      "judgeScore": 6,
+      "editorScore": 7,
+      "judgeScore": 5,
       "firstSeen": "2026-09-10",
-      "servePos": 52
-    },
-    {
-      "venue": "Eye Filmmuseum",
-      "area": "Noord",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "source": "Eye Filmmuseum",
-      "link": "https://www.eyefilm.nl/en/programme/charles-burnett/1700972",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fassets.eyefilm.nl%2Fimages%2Fprogramme-item%2F_2900x1631_crop_center-center_none%2F1701015%2Fcampagnebeeld-Everyday-Blues-De-films-van-Charles-Burnett.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fassets.eyefilm.nl%2Fimages%2Fprogramme-item%2F_2900x1631_crop_center-center_none%2F1701015%2Fcampagnebeeld-Everyday-Blues-De-films-van-Charles-Burnett.webp",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "category": "stage",
-      "id": "web-eye-charles-burnett",
-      "title": "Everyday Blues – The Films of Charles Burnett",
-      "when": "Until Wed 23 Dec",
-      "freshness": "always",
-      "blurb": "The seldom-screened films of legendary American filmmaker Charles Burnett, a pioneer of the Black independent cinema movement of the ’70s and ’80s known as L.A. Rebellion.",
-      "why": "A film season at Eye",
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.55
-      ],
-      "editorScore": 8,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-13",
-      "servePos": 31
-    },
-    {
-      "id": "web-lbb-negen-straatjes-christmas-walk",
-      "title": "Negen Straatjes Christmas Walk",
-      "venue": "Negen Straatjes (Nine Streets)",
-      "area": "Amsterdam-West",
-      "when": "This weekend",
-      "category": "out",
-      "freshness": "always",
-      "outdoor": true,
-      "kid": true,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fmooiste-kerstversiering-amsterdam-negen-straatjes.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fmooiste-kerstversiering-amsterdam-negen-straatjes.jpg",
-      "blurb": "Historic narrow streets with atmospheric festive lighting between charming 17th-century canal houses.",
-      "why": "Picturesque historic streets lit for Christmas",
-      "source": "Your Little Black Book",
-      "link": "https://duckduckgo.com/?q=Negen%20Straatjes%20Christmas%20Walk%20Negen%20Straatjes%20(Nine%20Streets)%20Amsterdam",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-30",
-      "servePos": 97
-    },
-    {
-      "id": "ams-ev-ij-hallen",
-      "title": "IJ-Hallen",
-      "venue": "IJ-Hallen",
-      "area": "Noord (NDSM)",
-      "when": "Monthly · one weekend",
-      "category": "market",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "from €6",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660",
-      "blurb": "Europe’s biggest flea market — 750 stalls across two NDSM shipyard warehouses, a proper treasure-hunt of vintage and junk.",
-      "why": "Europe’s biggest flea · NDSM",
-      "source": "Your Little Black Book · Maps",
-      "link": "https://www.google.com/maps/search/?api=1&query=IJ-Hallen%20Amsterdam",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "guide": "LBB weekendtips",
-      "tier": "bespoke",
-      "buzz": 2,
-      "imageFocal": [
-        0.5,
-        0.55
-      ],
-      "editorScore": 8,
-      "firstSeen": "2026-08-29",
-      "servePos": 2
+      "servePos": 72
     },
     {
       "id": "ams-ev2-artis-aquarium",
@@ -2475,7 +3137,7 @@
         0.6
       ],
       "firstSeen": "2026-09-10",
-      "servePos": 28
+      "servePos": 41
     },
     {
       "id": "pllek-indoor",
@@ -2505,7 +3167,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 33
+      "servePos": 43
     },
     {
       "id": "cafe-chris",
@@ -2534,7 +3196,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 35
+      "servePos": 45
     },
     {
       "id": "foodhallen",
@@ -2565,7 +3227,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 34
+      "servePos": 58
     },
     {
       "id": "sauna-deco",
@@ -2593,7 +3255,7 @@
         0.6
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 69
+      "servePos": 82
     },
     {
       "id": "ams-vondelpark-play",
@@ -2623,7 +3285,70 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 112
+      "servePos": 138
+    },
+    {
+      "id": "web-scout-marocaine",
+      "title": "Marocaine",
+      "venue": "Marocaine (former 't Stuivertje)",
+      "area": "Hazenstraat, Jordaan",
+      "when": "Now open · dinner",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "€€",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg",
+      "blurb": "Chef Rachid El Mouhandiz, who scored a 9- in Het Parool, turns his Jordaan spot into a full ode to Moroccan cooking.",
+      "why": "Parool-9 chef goes full Moroccan",
+      "source": "Fresh find",
+      "link": "https://marocaine.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-09-05",
+      "servePos": 67
+    },
+    {
+      "id": "web-scout-de-poldervogel",
+      "title": "De Poldervogel",
+      "venue": "De Poldervogel",
+      "area": "Watergraafsmeer, Oost",
+      "when": "Just opened · dinner",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "€€",
+      "blurb": "Alumni of De Kas and Vuurtoreneiland open a seasonal neighborhood restaurant — refined comfort food, sharing plates, zero fuss.",
+      "why": "De Kas pedigree, buurt prices",
+      "source": "Fresh find",
+      "link": "https://www.restaurantdepoldervogel.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "none",
+      "editorScore": 7,
+      "judgeScore": 7,
+      "firstSeen": "2026-09-05",
+      "servePos": 83
     },
     {
       "id": "the-movies",
@@ -2652,40 +3377,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 58
-    },
-    {
-      "id": "ams-b2-rijksmuseum",
-      "title": "Rijksmuseum",
-      "venue": "Rijksmuseum",
-      "area": "Zuid (Museumkwartier)",
-      "when": "Daily · 09:00–17:00",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "blurb": "The Netherlands’ treasure house — Rembrandt’s Night Watch, Vermeer and the Golden Age masters in a cathedral of a building.",
-      "why": "The Night Watch · the big one",
-      "source": "Kidsproof · Maps",
-      "link": "https://www.google.com/maps/search/?api=1&query=Rijksmuseum%20Amsterdam",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FSouth_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg%2F1280px-South_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.350&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FSouth_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg%2F1280px-South_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "tier": "classic",
-      "buzz": 2,
-      "imageFocal": [
-        0.5,
-        0.35
-      ],
-      "firstSeen": "2026-09-03",
-      "servePos": 60
+      "servePos": 71
     },
     {
       "id": "web-scout-vermut",
@@ -2714,7 +3406,7 @@
       "editorScore": 7,
       "judgeScore": 7,
       "firstSeen": "2026-09-03",
-      "servePos": 68
+      "servePos": 84
     },
     {
       "id": "web-scout-two-story",
@@ -2748,7 +3440,7 @@
       "editorScore": 9,
       "judgeScore": 7,
       "firstSeen": "2026-09-03",
-      "servePos": 50
+      "servePos": 65
     },
     {
       "id": "east-beach",
@@ -2775,7 +3467,7 @@
         0.55
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 111
+      "servePos": 132
     },
     {
       "id": "de-pimpelmees",
@@ -2804,7 +3496,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 70
+      "servePos": 86
     },
     {
       "id": "web-scout-zuiver-wijnen",
@@ -2838,7 +3530,7 @@
       "editorScore": 6,
       "judgeScore": 6,
       "firstSeen": "2026-09-03",
-      "servePos": 62
+      "servePos": 73
     },
     {
       "id": "ams-b2-foam",
@@ -2869,7 +3561,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 71
+      "servePos": 85
     },
     {
       "id": "ams-ev2-droog",
@@ -2901,7 +3593,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 36
+      "servePos": 47
     },
     {
       "id": "ams-ev2-mendo",
@@ -2933,7 +3625,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 38
+      "servePos": 49
     },
     {
       "id": "ams-b2-moise",
@@ -2965,7 +3657,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 40
+      "servePos": 51
     },
     {
       "id": "ams-b2-patta",
@@ -2997,7 +3689,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 42
+      "servePos": 53
     },
     {
       "id": "ams-b2-x-bank",
@@ -3029,7 +3721,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 44
+      "servePos": 55
     },
     {
       "id": "ams-ev-melkweg",
@@ -3060,7 +3752,7 @@
         0.575
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 72
+      "servePos": 87
     },
     {
       "id": "ams-b2-mobilia",
@@ -3092,7 +3784,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 46
+      "servePos": 57
     },
     {
       "id": "ams-ev-utrecht",
@@ -3124,7 +3816,39 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 37
+      "servePos": 59
+    },
+    {
+      "id": "ams-b2-vlieger",
+      "title": "Vlieger",
+      "venue": "Vlieger",
+      "area": "Centrum (Amstel)",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2F4.bp.blogspot.com%2F--AHdyrnMcgs%2FU53ht8RshxI%2FAAAAAAAAELk%2FtaKnvOilL2Q%2Fs1600%2FIMG_5588.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2F4.bp.blogspot.com%2F--AHdyrnMcgs%2FU53ht8RshxI%2FAAAAAAAAELk%2FtaKnvOilL2Q%2Fs1600%2FIMG_5588.jpg",
+      "category": "shop",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "browse",
+      "blurb": "A two-floor temple to paper since 1869 — hundreds of colours, handmade sheets and card stacked to the ceiling.",
+      "why": "Paper heaven · since 1869",
+      "source": "Maps",
+      "link": "https://www.google.com/maps/search/?api=1&query=Vlieger%20Amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "when": "Daily · shop hours",
+      "tier": "bespoke",
+      "imageFocal": [
+        0.5,
+        0.55
+      ],
+      "editorScore": 8,
+      "firstSeen": "2026-09-03",
+      "servePos": 60
     },
     {
       "id": "ams-efteling",
@@ -3154,7 +3878,39 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 99
+      "servePos": 116
+    },
+    {
+      "id": "ams-ev-ij-hallen",
+      "title": "IJ-Hallen",
+      "venue": "IJ-Hallen",
+      "area": "Noord (NDSM)",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fwww.happyrichmillennial.com%2Fwp-content%2Fuploads%2F2020%2F05%2Fijhallen-.jpg%3Fw%3D660",
+      "category": "market",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "from €6",
+      "blurb": "Europe’s biggest flea market — 750 stalls across two NDSM shipyard warehouses, a proper treasure-hunt of vintage and junk.",
+      "why": "Europe’s biggest flea · NDSM",
+      "source": "Maps",
+      "link": "https://www.google.com/maps/search/?api=1&query=IJ-Hallen%20Amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "when": "Monthly · one weekend",
+      "tier": "bespoke",
+      "imageFocal": [
+        0.5,
+        0.55
+      ],
+      "editorScore": 8,
+      "firstSeen": "2026-08-29",
+      "servePos": 61
     },
     {
       "id": "ams-micropia",
@@ -3185,7 +3941,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 73
+      "servePos": 88
     },
     {
       "id": "ams-ev-paradiso",
@@ -3216,7 +3972,7 @@
         0.5499999999999999
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 74
+      "servePos": 89
     },
     {
       "id": "ams-lostin-kriterion",
@@ -3247,7 +4003,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 75
+      "servePos": 90
     },
     {
       "id": "ams-madurodam",
@@ -3277,7 +4033,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 101
+      "servePos": 118
     },
     {
       "id": "ams-ev2-nxt-museum",
@@ -3309,7 +4065,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 39
+      "servePos": 62
     },
     {
       "id": "ams-ev-muiderslot",
@@ -3340,7 +4096,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 76
+      "servePos": 91
     },
     {
       "id": "ams-ev-dappermarkt",
@@ -3369,7 +4125,38 @@
         0.13
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 113
+      "servePos": 133
+    },
+    {
+      "id": "ams-b2-rijksmuseum",
+      "title": "Rijksmuseum",
+      "venue": "Rijksmuseum",
+      "area": "Zuid (Museumkwartier)",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FSouth_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg%2F1280px-South_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.350&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FSouth_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg%2F1280px-South_facade_of_the_Rijksmuseum_Amsterdam_%2528DSCF0528%2529.jpg",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "blurb": "The Netherlands’ treasure house — Rembrandt’s Night Watch, Vermeer and the Golden Age masters in a cathedral of a building.",
+      "why": "The Night Watch · the big one",
+      "source": "Maps",
+      "link": "https://www.google.com/maps/search/?api=1&query=Rijksmuseum%20Amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "when": "Daily · 09:00–17:00",
+      "tier": "classic",
+      "imageFocal": [
+        0.5,
+        0.35
+      ],
+      "firstSeen": "2026-09-03",
+      "servePos": 92
     },
     {
       "id": "ams-ev-bloemenmarkt",
@@ -3399,7 +4186,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 102
+      "servePos": 120
     },
     {
       "id": "ams-lostin-de-filmhallen",
@@ -3430,7 +4217,7 @@
         0.4
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 77
+      "servePos": 93
     },
     {
       "id": "eye-screening",
@@ -3460,7 +4247,7 @@
         0.6499999999999999
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 79
+      "servePos": 95
     },
     {
       "id": "ams-b2-huis-marseille",
@@ -3491,7 +4278,7 @@
         0.5499999999999999
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 78
+      "servePos": 94
     },
     {
       "id": "ams-ev2-museum-van-loon",
@@ -3523,7 +4310,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 41
+      "servePos": 64
     },
     {
       "id": "ams-ev-marken-volendam",
@@ -3553,7 +4340,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 103
+      "servePos": 122
     },
     {
       "id": "ams-ev-zandvoort",
@@ -3583,7 +4370,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 105
+      "servePos": 124
     },
     {
       "id": "ams-ev-albert-cuyp",
@@ -3613,7 +4400,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 104
+      "servePos": 126
     },
     {
       "id": "ams-b2-stedelijk",
@@ -3644,7 +4431,7 @@
         0.5
       ],
       "firstSeen": "2026-09-03",
-      "servePos": 80
+      "servePos": 96
     },
     {
       "id": "ams-b2-upstream-gallery",
@@ -3675,7 +4462,7 @@
         0.55
       ],
       "firstSeen": "2026-09-05",
-      "servePos": 82
+      "servePos": 98
     },
     {
       "id": "ams-ev-kinderdijk",
@@ -3705,7 +4492,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 107
+      "servePos": 128
     },
     {
       "id": "ams-ev-waterlooplein",
@@ -3735,7 +4522,7 @@
       ],
       "editorScore": 8,
       "firstSeen": "2026-09-03",
-      "servePos": 106
+      "servePos": 130
     },
     {
       "id": "web-ra-2584042",
@@ -3760,50 +4547,16 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 6,
+      "popularity": 9,
       "imageWhy": "curated",
       "imageFocal": [
         0.5,
         0.65
       ],
-      "editorScore": 1,
-      "judgeScore": 1,
+      "editorScore": 5,
+      "judgeScore": 5,
       "firstSeen": "2026-11-30",
-      "servePos": 21
-    },
-    {
-      "id": "web-iams-straat-collectie",
-      "title": "STRAAT Collectie",
-      "venue": "STRAAT Museum – Street art en graffiti in Amsterdam",
-      "area": "NDSM-plein 1",
-      "when": "Until Sun 31 Jan",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69722aa2f8ac733b5bd29a0d%2Fiamsterdam_5.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F69722aa2f8ac733b5bd29a0d%2Fiamsterdam_5.webp",
-      "blurb": "Museum for street art and graffiti We focus on curating a collection that truly reflects the international street art movement.",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/straat-collectie",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-09-03",
-      "servePos": 84
+      "servePos": 20
     }
   ]
 }
