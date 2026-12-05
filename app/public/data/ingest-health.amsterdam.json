@@ -2,18 +2,6 @@
  "v": 1,
  "runs": [
   {
-   "date": "2026-10-27",
-   "kind": "daily",
-   "sources": {
-    "Het Parool PS": 6,
-    "Subbacultcha": 6,
-    "Amsterdam Foodie": 6,
-    "I amsterdam": 53,
-    "Resident Advisor": 30
-   },
-   "fresh": 7
-  },
-  {
    "date": "2026-10-28",
    "kind": "daily",
    "sources": {
@@ -631,6 +619,18 @@
     "Amsterdam Foodie": 5
    },
    "fresh": 66
+  },
+  {
+   "date": "2026-12-05",
+   "kind": "daily",
+   "sources": {
+    "Het Parool PS": 6,
+    "Subbacultcha": 6,
+    "Amsterdam Foodie": 6,
+    "I amsterdam": 56,
+    "Resident Advisor": 30
+   },
+   "fresh": 10
   }
  ],
  "alerts": []
