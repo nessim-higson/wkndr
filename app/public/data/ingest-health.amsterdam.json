@@ -2,18 +2,6 @@
  "v": 1,
  "runs": [
   {
-   "date": "2026-11-02",
-   "kind": "daily",
-   "sources": {
-    "Het Parool PS": 6,
-    "Subbacultcha": 6,
-    "Amsterdam Foodie": 6,
-    "I amsterdam": 52,
-    "Resident Advisor": 30
-   },
-   "fresh": 39
-  },
-  {
    "date": "2026-11-03",
    "kind": "daily",
    "sources": {
@@ -628,6 +616,30 @@
     "Resident Advisor": 30
    },
    "fresh": 8
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "weekly",
+   "sources": {
+    "I amsterdam · Your Little Black Book": 8,
+    "Your Little Black Book": 73,
+    "I amsterdam · ITA · Stadsschouwburg": 1,
+    "I amsterdam · de Appel": 1,
+    "I amsterdam · Kidsproof": 1,
+    "I amsterdam": 52,
+    "I amsterdam · Maps": 1,
+    "I amsterdam · Eye Filmmuseum": 1,
+    "Fresh find": 6,
+    "Resident Advisor": 25,
+    "AMUSE": 1,
+    "Eye Filmmuseum": 3,
+    "Kidsproof": 2,
+    "I amsterdam · AmsterdamTips": 1,
+    "Amsterdam Foodie": 2,
+    "Subbacultcha": 6,
+    "Het Parool PS": 3
+   },
+   "fresh": 73
   }
  ],
  "alerts": []
