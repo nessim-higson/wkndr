@@ -1,7 +1,34 @@
 {
- "generatedAt": "2026-12-16T16:14:52.925Z",
- "count": 9,
+ "generatedAt": "2026-12-17T11:50:39.102Z",
+ "count": 13,
  "inbox": [
+  {
+   "id": "web-ra-2591277",
+   "title": "acid chess club",
+   "venue": "dubble",
+   "area": "",
+   "when": "Thu 17 Dec · 18:00",
+   "category": "live",
+   "freshness": "weekend",
+   "outdoor": false,
+   "kid": false,
+   "price": "",
+   "blurb": "Yakruna at dubble.",
+   "why": "On Resident Advisor",
+   "source": "Resident Advisor",
+   "link": "https://ra.co/events/2591277",
+   "weatherFit": [
+    "HOT",
+    "WARM",
+    "COOL",
+    "COLD_WET",
+    "VOLATILE"
+   ],
+   "popularity": 3,
+   "firstSeen": "2026-12-14",
+   "inboxScore": 7.4,
+   "scoreWhy": "seen 3d ago · 3 going · on this weekend · taste: club"
+  },
   {
    "id": "web-iams-the-maker-market-xl-christmasmarket-at-de-centrale-markthal",
    "title": "The Maker Market XL: Christmasmarket at de Centrale Markthal",
@@ -30,24 +57,25 @@
     "https://app.thefeedfactory.nl/api/assets/6ad8849919db926b7741e06d/iamsterdam-foto-1-kerstman-saxofoon.webp"
    ],
    "firstSeen": "2026-12-14",
-   "inboxScore": 7.7,
-   "scoreWhy": "seen 2d ago · on this weekend · taste: maker market"
+   "inboxScore": 7.3,
+   "scoreWhy": "seen 3d ago · on this weekend · taste: maker market"
   },
   {
-   "id": "web-ra-2591277",
-   "title": "acid chess club",
-   "venue": "dubble",
-   "area": "",
-   "when": "Thu 17 Dec · 18:00",
-   "category": "live",
+   "id": "web-iams-40up-de-vorstin",
+   "title": "40UP - De Vorstin",
+   "venue": "Poppodium de Vorstin",
+   "area": "Hilversum",
+   "when": "Sat 19 Dec · 20:00",
+   "category": "drink",
    "freshness": "weekend",
    "outdoor": false,
    "kid": false,
-   "price": "",
-   "blurb": "Yakruna at dubble.",
-   "why": "On Resident Advisor",
-   "source": "Resident Advisor",
-   "link": "https://ra.co/events/2591277",
+   "price": "ticketed",
+   "image": "https://app.thefeedfactory.nl/api/assets/6ad94f0319db926b774309f8/ab68292d786d138b5679524893a3505684f836b8_01a15de2-bf54-73ed-89b7-77456e05caa4.webp",
+   "blurb": "Dancing to recognizable hits 40UP BIG BANG is a dance night for everyone who loves music from the 80s, 90s and now.",
+   "why": "On I amsterdam",
+   "source": "I amsterdam",
+   "link": "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing/40up-de-vorstin",
    "weatherFit": [
     "HOT",
     "WARM",
@@ -55,10 +83,65 @@
     "COLD_WET",
     "VOLATILE"
    ],
-   "popularity": 2,
-   "firstSeen": "2026-12-14",
-   "inboxScore": 7.6,
-   "scoreWhy": "seen 2d ago · 2 going · on this weekend · taste: club"
+   "verify": false,
+   "firstSeen": "2026-12-17",
+   "inboxScore": 7,
+   "scoreWhy": "seen today · on this weekend"
+  },
+  {
+   "id": "web-iams-the-amsterdam-winter-paradise",
+   "title": "The Amsterdam Winter Paradise",
+   "venue": "RAI Amsterdam",
+   "area": "Europaboulevard 22",
+   "when": "Until Sat 2 Jan",
+   "category": "out",
+   "freshness": "weekend",
+   "outdoor": true,
+   "kid": false,
+   "price": "ticketed",
+   "image": "https://app.thefeedfactory.nl/api/assets/6932ebf25dfd70544222f71f/Winterparadijs_3-1800.webp",
+   "blurb": "Winter fun Come and enjoy an unforgettable day out for young and old, packed with winter activities, spectacular attractions, fantastic live shows and endless skating and ice fun.",
+   "why": "On I amsterdam",
+   "source": "I amsterdam",
+   "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/the-amsterdam-winter-paradise",
+   "weatherFit": [
+    "HOT",
+    "WARM",
+    "COOL"
+   ],
+   "verify": false,
+   "_gallery": [
+    "https://app.thefeedfactory.nl/api/assets/6932ec0a5dfd70544222f720/Winterparadijs_15dec_ByRox-1800.webp"
+   ],
+   "firstSeen": "2026-12-17",
+   "inboxScore": 7,
+   "scoreWhy": "seen today · on this weekend"
+  },
+  {
+   "id": "web-iams-trial-lesson-science-course-the-planet-earth-7-12-jaar",
+   "title": "Trial lesson science course: The planet Earth! 7-12 jaar",
+   "venue": "Hemlab",
+   "area": "Zaandam",
+   "when": "Until Thu 14 Jan",
+   "category": "out",
+   "freshness": "weekend",
+   "outdoor": true,
+   "kid": false,
+   "price": "ticketed",
+   "image": "https://app.thefeedfactory.nl/api/assets/6b198f50f6f00a471f157848/20261212_Science-cursus_de_planeet_aarde-IAM.webp",
+   "blurb": "Experimenting in the Hemlab In the Hemlab, the Science Laboratory for children, your young researcher will perform exciting experiments and conduct investigations on Saturdays and during the holidays.",
+   "why": "On I amsterdam",
+   "source": "I amsterdam",
+   "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/trial-lesson-science-course-the-planet-earth-7-12-jaar",
+   "weatherFit": [
+    "HOT",
+    "WARM",
+    "COOL"
+   ],
+   "verify": false,
+   "firstSeen": "2026-12-17",
+   "inboxScore": 7,
+   "scoreWhy": "seen today · on this weekend"
   },
   {
    "id": "web-ra-2607374",
@@ -85,8 +168,8 @@
    ],
    "popularity": 1,
    "firstSeen": "2026-12-16",
-   "inboxScore": 7.3,
-   "scoreWhy": "seen today · 1 going · on this weekend"
+   "inboxScore": 7,
+   "scoreWhy": "seen 1d ago · 1 going · on this weekend"
   },
   {
    "id": "web-iams-sandberg-end-of-year-party-x-orsimanirana-soundsystem",
@@ -113,12 +196,12 @@
    ],
    "verify": false,
    "firstSeen": "2026-12-16",
-   "inboxScore": 7,
-   "scoreWhy": "seen today · on this weekend"
+   "inboxScore": 6.7,
+   "scoreWhy": "seen 1d ago · on this weekend"
   },
   {
-   "id": "rss-het-parool-ps-dit-zijn-de-10-best-beoordeelde-amsterdamse-rest",
-   "title": "Dit zijn de 10 best beoordeelde Amsterdamse restaurants van 2026",
+   "id": "rss-het-parool-ps-sacha-33-en-haar-vriend-gingen-ruim-twee-keer-zo",
+   "title": "Sacha (33) en haar vriend gingen ruim twee keer zo groot wonen in Zuidoost: ‘Wat ga ik met",
    "venue": "Het Parool PS",
    "area": "",
    "when": "This weekend",
@@ -130,7 +213,7 @@
    "blurb": "Featured this week by Het Parool PS.",
    "why": "In this week's Het Parool PS",
    "source": "Het Parool PS",
-   "link": "https://www.parool.nl/proefwerk/dit-zijn-de-10-best-beoordeelde-amsterdamse-restaurants-van-2026~bb710283/",
+   "link": "https://www.parool.nl/amsterdam/sacha-33-en-haar-vriend-gingen-ruim-twee-keer-zo-groot-wonen-in-zuidoost-wat-ga-ik-met-al-deze-ruimte-doen~b0060dcd/",
    "weatherFit": [
     "HOT",
     "WARM",
@@ -139,40 +222,13 @@
     "VOLATILE"
    ],
    "verify": true,
-   "firstSeen": "2026-12-16",
-   "inboxScore": 3.3,
-   "scoreWhy": "seen today · taste: amsterdamse"
-  },
-  {
-   "id": "rss-het-parool-ps-sterre-29-en-olaf-30-zoenden-weleens-maar-vonden",
-   "title": "Sterre (29) en Olaf (30) zoenden weleens, maar vonden lange tijd hun vriendschap belangrij",
-   "venue": "Het Parool PS",
-   "area": "",
-   "when": "This weekend",
-   "category": "out",
-   "freshness": "weekend",
-   "outdoor": false,
-   "kid": false,
-   "price": "",
-   "blurb": "Featured this week by Het Parool PS.",
-   "why": "In this week's Het Parool PS",
-   "source": "Het Parool PS",
-   "link": "https://www.parool.nl/ps/sterre-29-en-olaf-30-zoenden-weleens-maar-vonden-lange-tijd-hun-vriendschap-belangrijker-daarna-wist-ik-dat-ik-er-echt-voor-moest-gaan~b10866d1/",
-   "weatherFit": [
-    "HOT",
-    "WARM",
-    "COOL",
-    "COLD_WET",
-    "VOLATILE"
-   ],
-   "verify": true,
-   "firstSeen": "2026-12-16",
+   "firstSeen": "2026-12-17",
    "inboxScore": 3,
    "scoreWhy": "seen today"
   },
   {
-   "id": "rss-het-parool-ps-bar-nico-pioniert-in-zuidoost-met-espresso-en-ve",
-   "title": "Bar Nico pioniert in Zuidoost met espresso en vers desembrood: ‘Deze buurt wordt ingrijpen",
+   "id": "rss-het-parool-ps-muriel-d-ansembourg-54-maakte-dit-jaar-truly-nak",
+   "title": "Muriel d’Ansembourg (54) maakte dit jaar Truly Naked, winnaar van zes Gouden Kalveren: ‘He",
    "venue": "Het Parool PS",
    "area": "",
    "when": "This weekend",
@@ -184,7 +240,7 @@
    "blurb": "Featured this week by Het Parool PS.",
    "why": "In this week's Het Parool PS",
    "source": "Het Parool PS",
-   "link": "https://www.parool.nl/uit-in-amsterdam/bar-nico-pioniert-in-zuidoost-met-espresso-en-vers-desembrood-deze-buurt-wordt-ingrijpend-anders~bdb1ee89/",
+   "link": "https://www.parool.nl/ps/muriel-d-ansembourg-54-maakte-dit-jaar-truly-naked-winnaar-van-zes-gouden-kalveren-het-kind-in-mij-wil-dat-iedereen-het-mooi-vindt~bb8bdad8/",
    "weatherFit": [
     "HOT",
     "WARM",
@@ -193,13 +249,13 @@
     "VOLATILE"
    ],
    "verify": true,
-   "firstSeen": "2026-12-16",
+   "firstSeen": "2026-12-17",
    "inboxScore": 3,
    "scoreWhy": "seen today"
   },
   {
-   "id": "rss-het-parool-ps-deze-sportapp-wil-amsterdammers-aan-elkaar-koppe",
-   "title": "Deze sportapp wil Amsterdammers aan elkaar koppelen voor een potje padel of voetbal: ‘Ik h",
+   "id": "rss-het-parool-ps-geen-ruimte-voor-ik-verv-l-me-14-dagen-kerstvaka",
+   "title": "Geen ruimte voor ‘Ik vervéél me’: 14 dagen kerstvakantie, 14 kerstactiviteiten voor het he",
    "venue": "Het Parool PS",
    "area": "",
    "when": "This weekend",
@@ -211,7 +267,7 @@
    "blurb": "Featured this week by Het Parool PS.",
    "why": "In this week's Het Parool PS",
    "source": "Het Parool PS",
-   "link": "https://www.parool.nl/ps/deze-sportapp-wil-amsterdammers-aan-elkaar-koppelen-voor-een-potje-padel-of-voetbal-ik-heb-hierdoor-een-hechte-vriendengroep-opgebouwd~b9667f0a/",
+   "link": "https://www.parool.nl/amsterdam/geen-ruimte-voor-ik-verveel-me-14-dagen-kerstvakantie-14-kerstactiviteiten-voor-het-hele-gezin~b53f7eaf/",
    "weatherFit": [
     "HOT",
     "WARM",
@@ -220,7 +276,61 @@
     "VOLATILE"
    ],
    "verify": true,
-   "firstSeen": "2026-12-16",
+   "firstSeen": "2026-12-17",
+   "inboxScore": 3,
+   "scoreWhy": "seen today"
+  },
+  {
+   "id": "rss-het-parool-ps-cabaretier-david-van-rosmalen-brengt-bochten-aan",
+   "title": "Cabaretier David van Rosmalen brengt bochten aan in kaarsrechte wegen",
+   "venue": "Het Parool PS",
+   "area": "",
+   "when": "This weekend",
+   "category": "out",
+   "freshness": "weekend",
+   "outdoor": false,
+   "kid": false,
+   "price": "",
+   "blurb": "Featured this week by Het Parool PS.",
+   "why": "In this week's Het Parool PS",
+   "source": "Het Parool PS",
+   "link": "https://www.parool.nl/ps/cabaretier-david-van-rosmalen-brengt-bochten-aan-in-kaarsrechte-wegen~b2b66f5e/",
+   "weatherFit": [
+    "HOT",
+    "WARM",
+    "COOL",
+    "COLD_WET",
+    "VOLATILE"
+   ],
+   "verify": true,
+   "firstSeen": "2026-12-17",
+   "inboxScore": 3,
+   "scoreWhy": "seen today"
+  },
+  {
+   "id": "rss-het-parool-ps-op-de-prins-hendrikkade-sluit-je-nu-aan-in-de-ri",
+   "title": "Op de Prins Hendrikkade sluit je nu aan in de rij voor een Filipijnse bakker met ubetaartj",
+   "venue": "Het Parool PS",
+   "area": "",
+   "when": "This weekend",
+   "category": "out",
+   "freshness": "weekend",
+   "outdoor": false,
+   "kid": false,
+   "price": "",
+   "blurb": "Featured this week by Het Parool PS.",
+   "why": "In this week's Het Parool PS",
+   "source": "Het Parool PS",
+   "link": "https://www.parool.nl/uit-in-amsterdam/op-de-prins-hendrikkade-sluit-je-nu-aan-in-de-rij-voor-een-filipijnse-bakker-met-ubetaartjes-en-manila-pandan-cloud~bafa2065/",
+   "weatherFit": [
+    "HOT",
+    "WARM",
+    "COOL",
+    "COLD_WET",
+    "VOLATILE"
+   ],
+   "verify": true,
+   "firstSeen": "2026-12-17",
    "inboxScore": 3,
    "scoreWhy": "seen today"
   },
@@ -248,8 +358,8 @@
    ],
    "verify": true,
    "firstSeen": "2026-12-16",
-   "inboxScore": 3,
-   "scoreWhy": "seen today"
+   "inboxScore": 2.7,
+   "scoreWhy": "seen 1d ago"
   }
  ]
 }
