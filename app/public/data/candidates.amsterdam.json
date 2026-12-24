@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-21T19:54:07.779Z",
-  "count": 9,
+  "generatedAt": "2026-12-24T17:17:28.259Z",
+  "count": 8,
   "candidates": [
+    {
+      "id": "web-lbb-wereldkerstcircus-in-carr",
+      "title": "Wereldkerstcircus in Carré",
+      "venue": "Koninklijk Theater Carré",
+      "area": "Amsterdam",
+      "when": "Until Sun 3 Jan",
+      "category": "stage",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg",
+      "imageWhy": "organiser",
+      "blurb": "40th anniversary edition of Christmas circus with spectacular acts in Amsterdam's most beautiful theatre setting.",
+      "source": "Your Little Black Book",
+      "link": "https://carre.nl/voorstelling/wereldkerstcircus-2627",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": true,
+      "price": "varies",
+      "why": "Classic festive family tradition, premium venue",
+      "editorScore": 5
+    },
     {
       "id": "web-lbb-tips-1-discover-the-nocturnal-world-during-darkness-i",
       "title": "1 Discover the nocturnal world during Darkness in ARTIS",
@@ -51,17 +77,17 @@
       "editorScore": 1
     },
     {
-      "id": "rss-amsterdam-foodie-a-foodie-s-guide-to-stockholm-restaurants-bars",
-      "title": "A Foodie’s Guide to Stockholm Restaurants & Bars",
-      "venue": "Amsterdam Foodie",
-      "area": "",
-      "when": "This weekend",
+      "id": "web-scout-marocaine",
+      "title": "Marocaine",
+      "venue": "Marocaine (former 't Stuivertje)",
+      "area": "Hazenstraat, Jordaan",
+      "when": "Now open · dinner",
       "category": "eat",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2021%2F08%2FMeatballs-for-the-People-Stockholm.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.550&fpy=0.575&output=jpg&default=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2021%2F08%2FMeatballs-for-the-People-Stockholm.jpg",
-      "imageWhy": "event-page",
-      "blurb": "Featured this week by Amsterdam Foodie.",
-      "source": "Amsterdam Foodie",
-      "link": "https://www.amsterdamfoodie.nl/food-travel/stockholm-restaurants/",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg",
+      "imageWhy": "organiser",
+      "blurb": "Chef Rachid El Mouhandiz, who scored a 9- in Het Parool, turns his Jordaan spot into a full ode to Moroccan cooking.",
+      "source": "Fresh find",
+      "link": "https://marocaine.nl/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -69,11 +95,11 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "freshness": "weekend",
+      "freshness": "new",
       "outdoor": false,
       "kid": false,
-      "price": "",
-      "why": "In this week's Amsterdam Foodie"
+      "price": "€€",
+      "why": "Parool-9 chef goes full Moroccan"
     },
     {
       "id": "web-iams-de-hortus-winteravonden",
@@ -83,7 +109,7 @@
       "when": "Until Sun 3 Jan",
       "category": "out",
       "imageWhy": "none",
-      "blurb": "Winter garden walks through tropical glasshouses with twilight tours, campfire, and warm beverages.",
+      "blurb": "Evening walks through botanical gardens and tropical greenhouses with mulled wine and hot chocolate by campfire.",
       "source": "I amsterdam · Your Little Black Book",
       "link": "https://www.iamsterdam.com/uit/agenda/festivals/events/de-hortus-winteravonden",
       "buzz": 2,
@@ -96,31 +122,8 @@
       "outdoor": true,
       "kid": true,
       "price": "ticketed",
-      "why": "Magical botanical winter escape",
-      "editorScore": 7
-    },
-    {
-      "id": "web-lbb-tips-10-go-ice-skating-in-amsterdam",
-      "title": "10 Go ice skating in Amsterdam",
-      "venue": "",
-      "area": "",
-      "when": "Until Sat 16 Jan",
-      "category": "out",
-      "imageWhy": "none",
-      "blurb": "Ready to lace up your skates? You don't have to wait for natural ice! Fortunately, the ice rink on Museumplein is back again this winter! You can skate here unt",
-      "source": "Your Little Black Book",
-      "link": "https://www.jaapeden.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "why": "One of LBB's weekend tips",
-      "editorScore": 3
+      "why": "Cosy winter garden stroll",
+      "editorScore": 6
     },
     {
       "id": "web-lbb-tips-9-last-two-days-of-the-amsterdam-winter-paradise",
@@ -146,8 +149,8 @@
       "editorScore": 4
     },
     {
-      "id": "rss-het-parool-ps-we-laten-dat-stomme-ongeluk-niet-bepalen-dat-ons",
-      "title": "‘We laten dat stomme ongeluk niet bepalen dat ons avontuur hier ophoudt’",
+      "id": "rss-het-parool-ps-dit-zijn-de-beste-series-van-2026-volgens-parool",
+      "title": "Dit zijn de beste series van 2026 volgens Paroolrecensenten",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -155,7 +158,7 @@
       "imageWhy": "none",
       "blurb": "Featured this week by Het Parool PS.",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/bij-de-bovenste-treden-deed-ik-een-misstap-en-viel-ik-zeven-meter-naar-beneden~b11a49c46/",
+      "link": "https://www.parool.nl/ps/dit-zijn-de-beste-series-van-2026-volgens-paroolrecensenten~bb513a55/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -170,8 +173,8 @@
       "why": "In this week's Het Parool PS"
     },
     {
-      "id": "rss-het-parool-ps-zelfs-de-hel-kampt-met-woningnood-tijdens-het-fe",
-      "title": "Zelfs de hel kampt met woningnood tijdens het festival Winterkaravaan",
+      "id": "rss-het-parool-ps-in-de-kerstboom-op-het-haarlemmerplein-dansten-d",
+      "title": "In de kerstboom op het Haarlemmerplein dansten de elektrische lampjes veilig en zachtjes m",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -179,7 +182,7 @@
       "imageWhy": "none",
       "blurb": "Featured this week by Het Parool PS.",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/zelfs-de-hel-kampt-met-woningnood-tijdens-het-festival-winterkaravaan~b9cdba145/",
+      "link": "https://www.parool.nl/ps/in-de-kerstboom-op-het-haarlemmerplein-dansten-de-elektrische-lampjes-veilig-en-zachtjes-mee-met-de-wind~b132258f/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -192,30 +195,6 @@
       "kid": false,
       "price": "",
       "why": "In this week's Het Parool PS"
-    },
-    {
-      "id": "web-scout-de-poldervogel",
-      "title": "De Poldervogel",
-      "venue": "De Poldervogel",
-      "area": "Watergraafsmeer, Oost",
-      "when": "Just opened · dinner",
-      "category": "eat",
-      "imageWhy": "none",
-      "blurb": "Alumni of De Kas and Vuurtoreneiland open a seasonal neighborhood restaurant — refined comfort food, sharing plates, zero fuss.",
-      "source": "Fresh find",
-      "link": "https://www.restaurantdepoldervogel.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "freshness": "new",
-      "outdoor": false,
-      "kid": false,
-      "price": "€€",
-      "why": "De Kas pedigree, buurt prices"
     }
   ]
 }
