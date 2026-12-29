@@ -3,18 +3,6 @@
  "runs": [
   {
    "date": "2026-11-23",
-   "kind": "daily",
-   "sources": {
-    "Het Parool PS": 6,
-    "Subbacultcha": 6,
-    "Amsterdam Foodie": 6,
-    "I amsterdam": 57,
-    "Resident Advisor": 30
-   },
-   "fresh": 34
-  },
-  {
-   "date": "2026-11-23",
    "kind": "weekly",
    "sources": {
     "Your Little Black Book · I amsterdam": 2,
@@ -674,6 +662,18 @@
     "Het Parool PS": 4
    },
    "fresh": 48
+  },
+  {
+   "date": "2026-12-29",
+   "kind": "daily",
+   "sources": {
+    "Het Parool PS": 6,
+    "Subbacultcha": 6,
+    "Amsterdam Foodie": 6,
+    "I amsterdam": 44,
+    "Resident Advisor": 30
+   },
+   "fresh": 4
   }
  ],
  "alerts": []
