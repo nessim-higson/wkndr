@@ -1,115 +1,22 @@
 {
-  "generatedAt": "2026-12-28T20:50:04.964Z",
-  "count": 70,
+  "generatedAt": "2026-12-31T17:55:58.358Z",
+  "count": 67,
   "pending": [
     {
-      "id": "web-lbb-alf-avondmarkt-bij-amstel1",
-      "title": "ALF Avondmarkt bij Amstel1",
-      "venue": "De Lichtstraat, Amstel1",
-      "area": "Amsterdam-Centrum",
-      "when": "Sat 2 Jan · 15:00–21:00",
-      "category": "market",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": true,
-      "price": "Free",
-      "blurb": "Evening market under glass with street food, vintage goods, and light art installations.",
-      "why": "Market meets light festival beneath Stopera",
-      "source": "Your Little Black Book",
-      "link": "https://amstel1.nl/agenda/avondmarkt-1-januari/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "none",
-      "editorScore": 6,
-      "judgeScore": 6,
-      "buzz": 1,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "llm-stedelijk-the-best-dutch-book-designs-2025",
-      "title": "The Best Dutch Book Designs 2025",
-      "venue": "Stedelijk Museum Amsterdam",
-      "area": "Museumplein",
-      "when": "Sat 2 Jan – Sun 3 Jan · 10:00–18:00",
-      "category": "art",
-      "freshness": "ending",
-      "outdoor": false,
-      "kid": false,
-      "price": "€22.50",
-      "blurb": "Curated showcase of the Netherlands' finest recent book design—typography, layout, and binding as fine art.",
-      "why": "Closes Jan 10; niche gem for design lovers",
-      "source": "Stedelijk",
-      "link": "https://www.stedelijk.nl/en/exhibitions",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "none",
-      "imageFocal": [
-        0.625,
-        0.5
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "llm-stedelijk-common-practice-collaborations-in-art-and-design",
-      "title": "Common Practice: Collaborations in Art and Design",
-      "venue": "Stedelijk Museum Amsterdam",
-      "area": "Museumplein",
-      "when": "Sat 2 Jan – Sun 3 Jan · 10:00–18:00",
-      "category": "art",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": true,
-      "price": "€22.50",
-      "blurb": "Exploration of how artists and designers work together across disciplines, with participatory workshops included.",
-      "why": "Hands-on, design-focused; family-friendly activities",
-      "source": "Stedelijk",
-      "link": "https://www.stedelijk.nl/en/exhibitions",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "none",
-      "imageFocal": [
-        0.625,
-        0.5
-      ],
-      "editorScore": 6,
-      "judgeScore": 6,
-      "firstSeen": "2026-11-30"
-    },
-    {
-      "id": "web-lbb-kuuma-social-sauna",
-      "title": "Kuuma Social Sauna",
-      "venue": "Kuuma",
-      "area": "Multiple locations",
-      "when": "Fri 1 Jan",
+      "id": "web-i-amsterdam-chinese-new-year-lion-dance",
+      "title": "Chinese New Year Lion Dance",
+      "venue": "Nieuwmarkt & Zeedijk",
+      "area": "Centrum (Chinatown)",
+      "when": "Sat 2 Jan · afternoon/evening",
       "category": "out",
       "freshness": "weekend",
       "outdoor": false,
-      "kid": false,
-      "price": "Varies",
-      "blurb": "Small-scale social sauna perfect for relaxing, chatting with friends, meeting new people; book sessions ahead.",
-      "why": "Relaxed start to new year with community vibe",
-      "source": "Your Little Black Book",
-      "link": "https://kuuma.nl/amsterdam/",
+      "kid": true,
+      "price": "free",
+      "blurb": "Street celebration with lion dance, firecrackers and energy in Amsterdam's historic Chinatown district.",
+      "why": "Annual tradition, day-time-friendly",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/explore/neighbourhoods/centrum/things-to-do-in-nieuwmarkt",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -117,11 +24,38 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "verify": false,
+      "verify": true,
       "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "buzz": 1,
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "web-ra-2605148",
+      "title": "NYD: Doppelgang • Elias Mazian • Emvae & Moxes • Laura Meester • Makam",
+      "venue": "Radio Radio",
+      "area": "",
+      "when": "Fri 1 Jan · 17:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "Doppelgang, Elias Mazian, Emvae, Moxes and more at Radio Radio.",
+      "why": "51 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2605148",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 51,
+      "imageWhy": "none",
+      "editorScore": 6,
+      "judgeScore": 6,
       "firstSeen": "2026-12-28"
     },
     {
@@ -135,8 +69,8 @@
       "outdoor": false,
       "kid": false,
       "price": "",
-      "blurb": "Cosy neighbourhood bistro perfect for lunch, drinks, bitterballs and ringing in the new year with friends.",
-      "why": "Relaxed local spot to celebrate with friends",
+      "blurb": "Neighborhood bistro serving lunch, snacks, and liquid celebrations with bitterballs.",
+      "why": "Cozy spot to start the year with friends",
       "source": "Your Little Black Book",
       "link": "https://duckduckgo.com/?q=Arie%20Nieuwjaarsborrel%20Arie%20Amsterdam",
       "weatherFit": [
@@ -147,63 +81,6 @@
         "VOLATILE"
       ],
       "verify": false,
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "web-lbb-wereldkerstcircus-at-koninklijk-theater-carr",
-      "title": "Wereldkerstcircus at Koninklijk Theater Carré",
-      "venue": "Koninklijk Theater Carré",
-      "area": "Amsterdam",
-      "when": "Fri 1 Jan · 13:00 & 17:00",
-      "category": "stage",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": true,
-      "price": "Varies",
-      "blurb": "Fortieth anniversary circus festival with international performers and spectacular acts to celebrate the new year.",
-      "why": "Festive circus spectacle for all ages",
-      "source": "Your Little Black Book",
-      "link": "https://carre.nl/voorstelling/wereldkerstcircus-2627",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "buzz": 1,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "web-ra-2578425",
-      "title": "Sissi's NYE",
-      "venue": "SISSI'S Amsterdam",
-      "area": "",
-      "when": "Fri 1 Jan · 00:30",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "DJ Chuckie, Hayley Zalassi, Jesse Maas, Renceau and more at SISSI'S Amsterdam.",
-      "why": "473 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2578425",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 473,
       "imageWhy": "none",
       "editorScore": 5,
       "judgeScore": 5,
@@ -231,43 +108,11 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 11,
+      "popularity": 17,
       "imageWhy": "none",
       "editorScore": 5,
       "judgeScore": 5,
       "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "llm-kidsproof-abracadabra-goochelen-van-houdini-tot-hans-klok",
-      "title": "Abracadabra! Goochelen van Houdini tot Hans Klok",
-      "venue": "Joods Museum",
-      "area": "Amsterdam",
-      "when": "Sat 2 Jan – Sun 3 Jan",
-      "category": "art",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": true,
-      "price": "ticketed",
-      "blurb": "Magic exhibition from golden age of illusion featuring Houdini, Hans Klok and interactive disappearing tricks.",
-      "why": "Unique immersive magic show, interactive tricks",
-      "source": "Kidsproof",
-      "link": "https://www.kidsproof.nl/amsterdam",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "none",
-      "imageFocal": [
-        0.5,
-        0.5499999999999999
-      ],
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-10-15"
     },
     {
       "id": "web-ra-2565968",
@@ -292,7 +137,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 15,
+      "popularity": 18,
       "imageWhy": "organiser",
       "imageFocal": [
         0.5,
@@ -304,21 +149,21 @@
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "llm-your-little-black-book-19-cozy-cafes-in-amsterdam-that-are-open-on-janu",
-      "title": "19 Cozy Cafes in Amsterdam That Are Open on January 1st",
-      "venue": "Various",
+      "id": "web-lbb-wereldkerstcircus-in-carr",
+      "title": "Wereldkerstcircus in Carré",
+      "venue": "Carré",
       "area": "Amsterdam",
-      "when": "Fri 1 Jan",
-      "category": "drink",
+      "when": "Until Sun 3 Jan",
+      "category": "stage",
       "freshness": "weekend",
       "outdoor": false,
       "kid": true,
-      "price": "free–moderate",
-      "blurb": "Local guide to warm, welcoming cafés open New Year's Day for recovery and celebration.",
-      "why": "Practical insider tips for starting 2027",
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F08%2Ftheaterguide-ams-wereldcircus.jpg",
+      "blurb": "Spectacular circus acts celebrate 40 years with stunning performances in Amsterdam's most beautiful venue.",
+      "why": "Family-friendly circus tradition",
       "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2Fcafes-in-amsterdam-1-januari-open-maxwell.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.700&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2Fcafes-in-amsterdam-1-januari-open-maxwell.jpg",
+      "link": "https://carre.nl/voorstelling/wereldkerstcircus-2627",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -326,15 +171,16 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "verify": true,
-      "imageWhy": "event-page",
+      "verify": false,
+      "buzz": 1,
+      "imageWhy": "organiser",
       "imageFocal": [
-        0.7,
-        0.525
+        0.5,
+        0.55
       ],
       "editorScore": 4,
       "judgeScore": 4,
-      "firstSeen": "2026-12-28"
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "web-iams-materialising-memories",
@@ -469,73 +315,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "web-ra-2573245",
-      "title": "Skatecafe ...IsBurning",
-      "venue": "Skatecafe",
-      "area": "",
-      "when": "Fri 1 Jan · 07:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F2a7b8f68109523d0aed921ff4c7e42685cb817d3.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F2a7b8f68109523d0aed921ff4c7e42685cb817d3.jpg",
-      "blurb": "Club night at Skatecafe.",
-      "why": "116 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2573245",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 116,
-      "buzz": 1,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "web-ra-2574780",
-      "title": "Ratherlost - New Year's Day",
-      "venue": "Lofi",
-      "area": "",
-      "when": "Fri 1 Jan · 15:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F5fa8e35b253eff7d5cf2a5479eec87411f7a1a44.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.450&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F5fa8e35b253eff7d5cf2a5479eec87411f7a1a44.jpg",
-      "blurb": "Aaron J, Bambi (FR), Buttechno, Caim and more at Lofi.",
-      "why": "87 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2574780",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 87,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.575,
-        0.45
-      ],
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-12-28"
-    },
-    {
       "id": "web-ra-2578018",
       "title": "ONWARD 48H",
       "venue": "CLUB RAUM",
@@ -547,7 +326,7 @@
       "kid": false,
       "price": "",
       "blurb": "36framez, Amanda Mussi, AMORAL, Andy Martin and more at CLUB RAUM.",
-      "why": "119 going on RA",
+      "why": "134 going on RA",
       "source": "Resident Advisor",
       "link": "https://ra.co/events/2578018",
       "weatherFit": [
@@ -557,7 +336,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 119,
+      "popularity": 134,
       "imageWhy": "none",
       "editorScore": 4,
       "judgeScore": 4,
@@ -575,7 +354,7 @@
       "kid": false,
       "price": "",
       "blurb": "Alexia Glensy, Anabel Arroyo, Hashashin, Lobster and more at RADION.",
-      "why": "94 going on RA",
+      "why": "120 going on RA",
       "source": "Resident Advisor",
       "link": "https://ra.co/events/2585626",
       "weatherFit": [
@@ -585,7 +364,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 94,
+      "popularity": 120,
       "imageWhy": "none",
       "editorScore": 4,
       "judgeScore": 4,
@@ -604,7 +383,7 @@
       "price": "",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F585c86255da66e281073521f8d498784d64b76b6.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F585c86255da66e281073521f8d498784d64b76b6.jpg",
       "blurb": "Luna Ludmila, Idilay, Daan Donk at Het Salon.",
-      "why": "64 going on RA",
+      "why": "117 going on RA",
       "source": "Resident Advisor",
       "link": "https://ra.co/events/2599332",
       "weatherFit": [
@@ -614,68 +393,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 64,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "web-ra-2605148",
-      "title": "NYD: Doppelgang • Elias Mazian • Emvae & Moxes • Laura Meester • Makam",
-      "venue": "Radio Radio",
-      "area": "",
-      "when": "Fri 1 Jan · 17:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "Doppelgang, Elias Mazian, Emvae, Moxes and more at Radio Radio.",
-      "why": "29 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2605148",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 29,
-      "imageWhy": "none",
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "web-ra-2606872",
-      "title": "Supper's House x OMT Records",
-      "venue": "Supperclub",
-      "area": "",
-      "when": "Sat 2 Jan · 23:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F47b0d066af7b29dc241f8dfde853fa78931d0a0f.png&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F47b0d066af7b29dc241f8dfde853fa78931d0a0f.png",
-      "blurb": "Club night at Supperclub.",
-      "why": "199 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2606872",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 199,
+      "popularity": 117,
       "imageWhy": "organiser",
       "imageFocal": [
         0.5,
@@ -687,7 +405,7 @@
     },
     {
       "id": "web-ra-2613501",
-      "title": "Stuck in a Loop with GWEN DE LIEN (BG), Dinant van Tongeren (BE) - from (hard)house to tec",
+      "title": "Stuck in a Loop with GWEN DE LIEN (BG), Joris Turenhout (NL) - from (hard)house to techno",
       "venue": "John Doe",
       "area": "",
       "when": "Sat 2 Jan · 23:00",
@@ -698,7 +416,7 @@
       "price": "",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F40e6902618653424ef730a2e5acc683d85a4ea60.png&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.325&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F40e6902618653424ef730a2e5acc683d85a4ea60.png",
       "blurb": "GWEN DE LIEN, Joris Turenhout, Caelestis at John Doe.",
-      "why": "178 going on RA",
+      "why": "244 going on RA",
       "source": "Resident Advisor",
       "link": "https://ra.co/events/2613501",
       "weatherFit": [
@@ -708,44 +426,11 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 178,
+      "popularity": 244,
       "imageWhy": "organiser",
       "imageFocal": [
         0.575,
         0.325
-      ],
-      "editorScore": 4,
-      "judgeScore": 4,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "web-ra-2614814",
-      "title": "New Year's Party (QI by KIQI)",
-      "venue": "Yellow House",
-      "area": "",
-      "when": "Sat 2 Jan · 15:00",
-      "category": "live",
-      "freshness": "weekend",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2Fc3a98ab99e534b5fd2e8e80879b5441fae8cc76c.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.575&output=jpg&default=https%3A%2F%2Fimages.ra.co%2Fc3a98ab99e534b5fd2e8e80879b5441fae8cc76c.jpg",
-      "blurb": "Lola Palmer, Milo Passier, Cardo, KIQI and more at Yellow House.",
-      "why": "164 going on RA",
-      "source": "Resident Advisor",
-      "link": "https://ra.co/events/2614814",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "popularity": 164,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.575
       ],
       "editorScore": 4,
       "judgeScore": 4,
@@ -818,6 +503,67 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "web-iams-raad-van-de-raaf-6",
+      "title": "Raad van de Raaf (6+)",
+      "venue": "Wereldmuseum Amsterdam",
+      "area": "Linnaeusstraat 2",
+      "when": "Until Sat 24 Jul",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "blurb": "Children's exhibition on climate change In Raad van de Raaf you will meet the Dutch Raymi and the Greenlandic Ivalu.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/raad-van-de-raaf-6",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "none",
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-11-21"
+    },
+    {
+      "id": "web-iams-diamonds-after-dark",
+      "title": "Diamonds After Dark",
+      "venue": "Chin Chin Club",
+      "area": "Rozengracht 133",
+      "when": "Until Thu 24 Jun",
+      "category": "stage",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "ticketed",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada083c19db926b7744de00%2F03.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.675&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada083c19db926b7744de00%2F03.webp",
+      "blurb": "Diamonds After Dark — every Thursday at Le Souterrain As soon as the doors open, the restaurant transforms into a setting you won't find anywhere else in Amsterdam.",
+      "why": "On I amsterdam",
+      "source": "I amsterdam",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/diamonds-after-dark",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.675,
+        0.5
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "web-iams-east-living-room-sessions",
       "title": "EAST Living Room Sessions",
       "venue": "Hotel Casa Amsterdam",
@@ -884,20 +630,21 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "web-ra-2573574",
-      "title": "Nothing Personal",
-      "venue": "Supperclub",
+      "id": "web-ra-2574780",
+      "title": "Ratherlost - New Year's Day",
+      "venue": "Lofi",
       "area": "",
-      "when": "Fri 1 Jan · 23:00",
+      "when": "Fri 1 Jan · 15:00",
       "category": "live",
       "freshness": "weekend",
       "outdoor": false,
       "kid": false,
       "price": "",
-      "blurb": "Club night at Supperclub.",
-      "why": "328 going on RA",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F5fa8e35b253eff7d5cf2a5479eec87411f7a1a44.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.575&fpy=0.450&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F5fa8e35b253eff7d5cf2a5479eec87411f7a1a44.jpg",
+      "blurb": "Aaron J, Bambi (FR), Buttechno, Caim and more at Lofi.",
+      "why": "100 going on RA",
       "source": "Resident Advisor",
-      "link": "https://ra.co/events/2573574",
+      "link": "https://ra.co/events/2574780",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -905,11 +652,15 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 328,
-      "imageWhy": "none",
+      "popularity": 100,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.575,
+        0.45
+      ],
       "editorScore": 3,
       "judgeScore": 3,
-      "firstSeen": "2026-11-30"
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "web-ra-2587010",
@@ -934,7 +685,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 11,
+      "popularity": 15,
       "imageWhy": "organiser",
       "imageFocal": [
         0.6,
@@ -967,7 +718,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 1,
+      "popularity": 3,
       "imageWhy": "organiser",
       "imageFocal": [
         0.5,
@@ -1000,11 +751,44 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 7,
+      "popularity": 8,
       "imageWhy": "organiser",
       "imageFocal": [
         0.575,
         0.5
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "web-ra-2614814",
+      "title": "New Year's Party (QI by KIQI)",
+      "venue": "Yellow House",
+      "area": "",
+      "when": "Sat 2 Jan · 15:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F558b3b247dc6c658dfa206b5ff2e78011c6d9221.png&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.365&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F558b3b247dc6c658dfa206b5ff2e78011c6d9221.png",
+      "blurb": "Lola Palmer, Milo Passier, Cardo, KIQI and more at Yellow House.",
+      "why": "254 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2614814",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 254,
+      "imageWhy": "organiser",
+      "imageFocal": [
+        0.5,
+        0.365
       ],
       "editorScore": 3,
       "judgeScore": 3,
@@ -1033,7 +817,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 1,
+      "popularity": 2,
       "imageWhy": "organiser",
       "imageFocal": [
         0.5,
@@ -1076,21 +860,21 @@
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "llm-kidsproof-kerstvakantie-bij-het-marinemuseum",
-      "title": "Kerstvakantie bij het Marinemuseum",
-      "venue": "Nederlands Maritiem Museum",
-      "area": "Amsterdam",
-      "when": "Sat 2 Jan – Sun 3 Jan",
-      "category": "out",
-      "freshness": "weekend",
+      "id": "web-iams-tutankhamun-the-immersive-exhibition",
+      "title": "Tutankhamun - The Immersive Exhibition",
+      "venue": "Olympic Stadium Amsterdam",
+      "area": "Olympisch Stadion 2",
+      "when": "Until Sun 28 Feb",
+      "category": "art",
+      "freshness": "always",
       "outdoor": false,
       "kid": true,
       "price": "ticketed",
-      "blurb": "Maritime Museum holiday programme for kids still running this weekend with nautical activities and exhibits.",
-      "why": "School holidays programming continues",
-      "source": "Kidsproof",
-      "link": "https://www.kidsproof.nl/amsterdam",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.kidsproof.nl%2Famsterdam%2Fwp-content%2Fuploads%2F2026%2F04%2FVue-Amsterdam-houthavens-2026-4-reporters.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.600&output=jpg&default=https%3A%2F%2Fwww.kidsproof.nl%2Famsterdam%2Fwp-content%2Fuploads%2F2026%2F04%2FVue-Amsterdam-houthavens-2026-4-reporters.jpg",
+      "blurb": "Immersive exhibition exploring ancient Egypt and the famous pharaoh's tomb through cutting-edge projection technology.",
+      "why": "Captivating immersive history for curious minds",
+      "source": "I amsterdam · Kidsproof",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/tutankhamun-the-immersive-exhibition",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aeb39d167464de9663d056a%2Ftutrankamon_148-1024x683-cropped.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6aeb39d167464de9663d056a%2Ftutrankamon_148-1024x683-cropped.webp",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1098,15 +882,16 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "verify": true,
-      "imageWhy": "event-page",
+      "verify": false,
+      "buzz": 2,
+      "imageWhy": "organiser",
       "imageFocal": [
         0.5,
-        0.6
+        0.5
       ],
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-12-28"
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "web-iams-paradisos-studentendisco",
@@ -1142,21 +927,21 @@
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "web-iams-amstel1",
-      "title": "Amstel1",
-      "venue": "Amstel1",
-      "area": "Waterlooplein 6 6",
-      "when": "Until Sat 14 Aug",
-      "category": "shop",
-      "freshness": "always",
+      "id": "web-iams-summer-with-monika-re-release",
+      "title": "Summer with Monika (re-release)",
+      "venue": "LAB111",
+      "area": "Arie Biemondstraat 111",
+      "when": "Until Fri 8 Jan",
+      "category": "stage",
+      "freshness": "weekend",
       "outdoor": false,
       "kid": false,
       "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a99818ffc761f1e3d9dc0e9%2F20260612_1539_TheFoodLineUp_Testmarkt__JelleDraper_DSC_7924.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.525&fpy=0.550&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6a99818ffc761f1e3d9dc0e9%2F20260612_1539_TheFoodLineUp_Testmarkt__JelleDraper_DSC_7924.webp",
-      "blurb": "Fair food, from producer to bag At Versmarkt Amstel1, you will find only people with a passion for their craft.",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6b3334ccacfc6ef5fef1ff36%2Fa43cd0d3-896a-4261-8afa-d782c92a2f8d.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.475&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6b3334ccacfc6ef5fef1ff36%2Fa43cd0d3-896a-4261-8afa-d782c92a2f8d.webp",
+      "blurb": "Classic by Ingmar Bergman In this 1953 Swedish drama, you follow two young people who flee their boring city life in Stockholm.",
       "why": "On I amsterdam",
       "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/shopping/markets/amstel1",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/summer-with-monika-re-release",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1167,12 +952,12 @@
       "verify": false,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.525,
-        0.55
+        0.5,
+        0.475
       ],
       "editorScore": 2,
       "judgeScore": 2,
-      "firstSeen": "2026-12-12"
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "web-iams-cheeky-monday",
@@ -1242,49 +1027,21 @@
       "firstSeen": "2026-08-29"
     },
     {
-      "id": "web-iams-raad-van-de-raaf-6",
-      "title": "Raad van de Raaf (6+)",
-      "venue": "Wereldmuseum Amsterdam",
-      "area": "Linnaeusstraat 2",
-      "when": "Until Sat 24 Jul",
-      "category": "art",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "blurb": "Children's exhibition on climate change In Raad van de Raaf you will meet the Dutch Raymi and the Greenlandic Ivalu.",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/exhibitions/all-exhibitions/raad-van-de-raaf-6",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "none",
-      "editorScore": 2,
-      "judgeScore": 2,
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "web-iams-diamonds-after-dark",
-      "title": "Diamonds After Dark",
-      "venue": "Chin Chin Club",
-      "area": "Rozengracht 133",
-      "when": "Until Thu 24 Jun",
+      "id": "web-iams-laugh-out-proud",
+      "title": "Laugh Out Proud",
+      "venue": "The Famous Boom Chicago Comedy Show",
+      "area": "Rozengracht 117",
+      "when": "Until Thu 4 Mar",
       "category": "stage",
       "freshness": "always",
       "outdoor": false,
       "kid": false,
       "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada083c19db926b7744de00%2F03.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.675&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ada083c19db926b7744de00%2F03.webp",
-      "blurb": "Diamonds After Dark — every Thursday at Le Souterrain As soon as the doors open, the restaurant transforms into a setting you won't find anywhere else in Amsterdam.",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F66e8aafbc2305440a9b5eb21%2FLaugh_Out_Proud_main.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F66e8aafbc2305440a9b5eb21%2FLaugh_Out_Proud_main.webp",
+      "blurb": "Open mic for the LGBTQIA+ community This open mic is open to anyone who identifies as part of the LGBTQIA+ community. Standup, music, drag, puppets, PowerPoint- anything and everything goes.",
       "why": "On I amsterdam",
       "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/diamonds-after-dark",
+      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/laugh-out-proud",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1295,12 +1052,12 @@
       "verify": false,
       "imageWhy": "organiser",
       "imageFocal": [
-        0.675,
+        0.5,
         0.5
       ],
       "editorScore": 2,
       "judgeScore": 2,
-      "firstSeen": "2026-12-04"
+      "firstSeen": "2026-12-07"
     },
     {
       "id": "web-iams-feel-good-theatre-signature-show",
@@ -1402,6 +1159,62 @@
       "firstSeen": "2026-10-06"
     },
     {
+      "id": "web-ra-2573574",
+      "title": "Nothing Personal",
+      "venue": "Supperclub",
+      "area": "",
+      "when": "Fri 1 Jan · 23:00",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "Club night at Supperclub.",
+      "why": "334 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2573574",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 334,
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "web-ra-2578425",
+      "title": "Sissi's NYE w/ CHUCKIE, Hayley Zalassi, Jesse Maas b2b Renceau, Kaiena",
+      "venue": "SISSI'S Amsterdam",
+      "area": "",
+      "when": "Fri 1 Jan · 00:30",
+      "category": "live",
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "DJ Chuckie, Hayley Zalassi, Jesse Maas, Renceau and more at SISSI'S Amsterdam.",
+      "why": "499 going on RA",
+      "source": "Resident Advisor",
+      "link": "https://ra.co/events/2578425",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "popularity": 499,
+      "imageWhy": "none",
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "web-ra-2582667",
       "title": "Teletech x FYM",
       "venue": "Afas Live",
@@ -1440,7 +1253,7 @@
       "outdoor": false,
       "kid": false,
       "price": "",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fimages.ra.co%2F0ef3ca74bf913ceafdd898659c0fdc51e647334f.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fimages.ra.co%2F0ef3ca74bf913ceafdd898659c0fdc51e647334f.jpg",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F24%2FLefty_Gunplay_2025.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Doriginal&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F24%2FLefty_Gunplay_2025.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Doriginal",
       "blurb": "Alex Sharp at John Doe.",
       "why": "On Resident Advisor",
       "source": "Resident Advisor",
@@ -1452,8 +1265,8 @@
         "COLD_WET",
         "VOLATILE"
       ],
-      "popularity": 2,
-      "imageWhy": "organiser",
+      "popularity": 7,
+      "imageWhy": "portrait",
       "imageFocal": [
         0.5,
         0.5
@@ -1463,18 +1276,18 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "llm-your-little-black-book-weekend-tips-amsterdam-117-things-you-want-to-do",
-      "title": "Weekend tips Amsterdam: 117 things you want to do on December 31 + January 1, 2, 3",
+      "id": "llm-your-little-black-book-weekend-tips-amsterdam-117-things-to-do",
+      "title": "Weekend tips Amsterdam: 117 things to do",
       "venue": "Various",
       "area": "Amsterdam",
-      "when": "Thu 31 Dec – Sun 3 Jan",
+      "when": "Sat 2 Jan – Sun 3 Jan",
       "category": "out",
       "freshness": "weekend",
       "outdoor": false,
       "kid": true,
-      "price": "varies",
-      "blurb": "Comprehensive curated guide covering 117 activities across New Year's weekend in Amsterdam.",
-      "why": "Essential local planning resource for the full holiday perio",
+      "price": "free",
+      "blurb": "Curated guide to 117 activities across Amsterdam for the New Year weekend—restaurants, markets, galleries, and kid-friendly options.",
+      "why": "Comprehensive weekend planner, tailored to all interests",
       "source": "Your Little Black Book",
       "link": "https://www.yourlittleblackbook.me/en/",
       "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2FAmsterdam-Weekend-Guide-tips-overzicht-2027-ylbb-winter.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.650&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F12%2FAmsterdam-Weekend-Guide-tips-overzicht-2027-ylbb-winter.jpg",
@@ -1494,39 +1307,6 @@
       "editorScore": 1,
       "judgeScore": 1,
       "firstSeen": "2026-09-06"
-    },
-    {
-      "id": "web-iams-laugh-out-proud",
-      "title": "Laugh Out Proud",
-      "venue": "The Famous Boom Chicago Comedy Show",
-      "area": "Rozengracht 117",
-      "when": "Until Thu 4 Mar",
-      "category": "stage",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "ticketed",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F66e8aafbc2305440a9b5eb21%2FLaugh_Out_Proud_main.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F66e8aafbc2305440a9b5eb21%2FLaugh_Out_Proud_main.webp",
-      "blurb": "Open mic for the LGBTQIA+ community This open mic is open to anyone who identifies as part of the LGBTQIA+ community. Standup, music, drag, puppets, PowerPoint- anything and everything goes.",
-      "why": "On I amsterdam",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/theatre-and-stage/stage/laugh-out-proud",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": false,
-      "imageWhy": "organiser",
-      "imageFocal": [
-        0.5,
-        0.5
-      ],
-      "editorScore": 1,
-      "judgeScore": 1,
-      "firstSeen": "2026-12-07"
     },
     {
       "id": "web-ra-2614989",
@@ -1551,6 +1331,7 @@
         "COLD_WET",
         "VOLATILE"
       ],
+      "popularity": 1,
       "imageWhy": "organiser",
       "imageFocal": [
         0.3,
@@ -1563,18 +1344,18 @@
     {
       "id": "web-lbb-schaatsen-op-het-museumplein",
       "title": "Schaatsen op het Museumplein",
-      "venue": "Museumplein Ice Rink",
-      "area": "Museumplein",
+      "venue": "Museumplein Skating Rink",
+      "area": "South Amsterdam",
       "when": "Fri 1 Jan · 10:00–22:00",
       "category": "out",
       "freshness": "weekend",
       "outdoor": true,
       "kid": true,
-      "price": "Varies",
-      "blurb": "Atmospheric outdoor ice skating with nearby museums and warm chocolate milk to warm up afterwards.",
-      "why": "Classic winter activity in scenic setting",
+      "price": "varies",
+      "blurb": "Atmospheric outdoor ice skating with warming hot chocolate afterwards.",
+      "why": "Active, scenic way to start the new year",
       "source": "Your Little Black Book",
-      "link": "https://duckduckgo.com/?q=Schaatsen%20op%20het%20Museumplein%20Museumplein%20Ice%20Rink%20Amsterdam",
+      "link": "https://duckduckgo.com/?q=Schaatsen%20op%20het%20Museumplein%20Museumplein%20Skating%20Rink%20Amsterdam",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1582,35 +1363,36 @@
       ],
       "verify": false,
       "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
+      "editorScore": 6,
+      "judgeScore": 6,
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "web-i-amsterdam-chinese-new-year-celebrations-at-nieuwmarkt",
-      "title": "Chinese New Year celebrations at Nieuwmarkt",
-      "venue": "Nieuwmarkt & surrounds",
-      "area": "Centre-East",
-      "when": "Sat 2 Jan (lion dance & festivities)",
+      "id": "web-lbb-nieuwjaarsduik-at-sloterplas",
+      "title": "Nieuwjaarsduik at Sloterplas",
+      "venue": "Sloterstrand",
+      "area": "Amsterdam West",
+      "when": "Fri 1 Jan",
       "category": "out",
       "freshness": "weekend",
       "outdoor": true,
-      "kid": true,
-      "price": "Free",
-      "blurb": "Amsterdam's Chinatown rings in Chinese New Year with lion dances, firecrackers & street celebrations.",
-      "why": "Annual tradition on January 2",
-      "source": "I amsterdam",
-      "link": "https://www.iamsterdam.com/en/explore/neighbourhoods/centrum/things-to-do-in-nieuwmarkt",
+      "kid": false,
+      "price": "free to watch, participant reg",
+      "blurb": "Brave your first plunge of the year with other daring Amsterdammers, followed by afterparty.",
+      "why": "Literally freshen your new year start",
+      "source": "Your Little Black Book",
+      "link": "https://sloterplasnieuwjaarsduik.nl/",
       "weatherFit": [
         "HOT",
         "WARM",
         "COOL"
       ],
-      "verify": true,
+      "verify": false,
       "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
-      "firstSeen": "2026-12-28"
+      "editorScore": 6,
+      "judgeScore": 6,
+      "buzz": 1,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "web-iams-foodsteps-x-amsterdam-light-festival",
@@ -1639,8 +1421,8 @@
         0.575,
         0.45
       ],
-      "editorScore": 4,
-      "judgeScore": 4,
+      "editorScore": 3,
+      "judgeScore": 3,
       "firstSeen": "2026-11-28"
     },
     {
@@ -1670,8 +1452,8 @@
         0.5,
         0.6499999999999999
       ],
-      "editorScore": 1,
-      "judgeScore": 1,
+      "editorScore": 2,
+      "judgeScore": 2,
       "firstSeen": "2026-12-17"
     },
     {
@@ -1729,9 +1511,37 @@
       ],
       "verify": false,
       "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
+      "editorScore": 6,
+      "judgeScore": 6,
       "firstSeen": "2026-09-03"
+    },
+    {
+      "id": "web-scout-de-poldervogel",
+      "title": "De Poldervogel",
+      "venue": "De Poldervogel",
+      "area": "Watergraafsmeer, Oost",
+      "when": "Just opened · dinner",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "€€",
+      "blurb": "Alumni of De Kas and Vuurtoreneiland open a seasonal neighborhood restaurant — refined comfort food, sharing plates, zero fuss.",
+      "why": "De Kas pedigree, buurt prices",
+      "source": "Fresh find",
+      "link": "https://www.restaurantdepoldervogel.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "none",
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-09-05"
     },
     {
       "id": "web-scout-de-blauwe-parade",
@@ -1757,9 +1567,130 @@
       ],
       "verify": false,
       "imageWhy": "none",
-      "editorScore": 5,
-      "judgeScore": 5,
+      "editorScore": 6,
+      "judgeScore": 6,
       "firstSeen": "2026-09-03"
+    },
+    {
+      "id": "web-scout-zuiver-wijnen",
+      "title": "Zuiver Wijnen",
+      "venue": "Zuiver Wijnen",
+      "area": "De Ruyterkade 143, Centrum",
+      "when": "Now open",
+      "category": "drink",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "€€",
+      "blurb": "Natural wine bar and bottle shop on the IJ-side quay behind Central — low-intervention bottles without the ceremony.",
+      "why": "Natural wine on the quay",
+      "source": "Fresh find",
+      "link": "https://www.zuiverwijnen.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": false,
+      "imageWhy": "none",
+      "editorScore": 6,
+      "judgeScore": 6,
+      "firstSeen": "2026-09-03"
+    },
+    {
+      "id": "llm-kidsproof-de-zee-bij-fabrique-des-lumi-res",
+      "title": "De Zee bij Fabrique des Lumières",
+      "venue": "Fabrique des Lumières",
+      "area": "Amsterdam",
+      "when": "ongoing",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": true,
+      "price": "ticketed",
+      "blurb": "Immersive underwater world with magical projections—explore the ocean with dry feet during winter holidays.",
+      "why": "Spectacular light-based underwater adventure",
+      "source": "Kidsproof",
+      "link": "https://www.kidsproof.nl/amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": true,
+      "imageWhy": "none",
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "llm-kidsproof-abracadabra-goochelen-van-houdini-tot-hans-klok",
+      "title": "Abracadabra! Goochelen van Houdini tot Hans Klok",
+      "venue": "Joods Museum Amsterdam",
+      "area": "Amsterdam",
+      "when": "ongoing",
+      "category": "art",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": true,
+      "price": "ticketed",
+      "blurb": "Magical exhibition exploring the golden age of conjuring with Houdini, Hans Klok, mysterious tricks, and hands-on experiences for young magicians.",
+      "why": "Interactive magic exhibition, perfect for curious kids",
+      "source": "Kidsproof",
+      "link": "https://www.kidsproof.nl/amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": true,
+      "imageWhy": "none",
+      "imageFocal": [
+        0.5,
+        0.5
+      ],
+      "editorScore": 4,
+      "judgeScore": 4,
+      "firstSeen": "2026-10-15"
+    },
+    {
+      "id": "rss-het-parool-ps-in-paradiso-dwarrelen-de-jointjes-aan-ballonnen-",
+      "title": "In Paradiso dwarrelen de jointjes aan ballonnen naar beneden, maar het Ballonnenfeest is v",
+      "venue": "Het Parool PS",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "Featured this week by Het Parool PS.",
+      "why": "In this week's Het Parool PS",
+      "source": "Het Parool PS",
+      "link": "https://www.parool.nl/ps/in-paradiso-dwarrelen-de-jointjes-aan-ballonnen-naar-beneden-maar-het-ballonnenfeest-is-veel-meer-dan-dat~bccd6887/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": true,
+      "imageWhy": "venue",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FAmsterdam_Paradiso.jpg%2F1280px-Amsterdam_Paradiso.jpg&w=800&h=1200&fit=cover&a=attention&output=jpg&default=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FAmsterdam_Paradiso.jpg%2F1280px-Amsterdam_Paradiso.jpg",
+      "imageFocal": [
+        0.425,
+        0.5499999999999999
+      ],
+      "editorScore": 3,
+      "judgeScore": 3,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "rss-amsterdam-foodie-hossio-serra-d-ossa-alentejo-wine-but-not-as-we-",
@@ -1790,70 +1721,9 @@
         0.5,
         0.5499999999999999
       ],
-      "editorScore": 3,
-      "judgeScore": 3,
+      "editorScore": 2,
+      "judgeScore": 2,
       "firstSeen": "2026-11-16"
-    },
-    {
-      "id": "rss-amsterdam-foodie-best-chinese-restaurants-in-amsterdam-from-dim-s",
-      "title": "Best Chinese Restaurants in Amsterdam: from Dim Sum to Hotpot",
-      "venue": "Amsterdam Foodie",
-      "area": "",
-      "when": "This weekend",
-      "category": "eat",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "Featured this week by Amsterdam Foodie.",
-      "why": "In this week's Amsterdam Foodie",
-      "source": "Amsterdam Foodie",
-      "link": "https://www.amsterdamfoodie.nl/amsterdam-food-guide/best-chinese-restaurants-amsterdam/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "event-page",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2023%2F08%2FChina-Sichuan-Restaurant-Amsterdam.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.550&fpy=0.625&output=jpg&default=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2023%2F08%2FChina-Sichuan-Restaurant-Amsterdam.jpg",
-      "imageFocal": [
-        0.55,
-        0.625
-      ],
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-11-16"
-    },
-    {
-      "id": "rss-het-parool-ps-bar-brandstof-sluit-na-15-jaar-we-werden-geleefd",
-      "title": "Bar Brandstof sluit na 15 jaar: ‘We werden geleefd door de zaak, maar het was ook onze hui",
-      "venue": "Het Parool PS",
-      "area": "",
-      "when": "This weekend",
-      "category": "out",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "Featured this week by Het Parool PS.",
-      "why": "In this week's Het Parool PS",
-      "source": "Het Parool PS",
-      "link": "https://www.parool.nl/uit-in-amsterdam/bar-brandstof-sluit-na-15-jaar-we-werden-geleefd-door-de-zaak-maar-het-was-ook-onze-huiskamer~be53b6d4/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "none",
-      "editorScore": 3,
-      "judgeScore": 3,
-      "firstSeen": "2026-12-28"
     },
     {
       "id": "rss-subbacultcha-interview-with-milkweed",
@@ -1884,8 +1754,41 @@
       "firstSeen": "2026-10-24"
     },
     {
-      "id": "rss-het-parool-ps-de-amsterdamse-familie-stuy-exploiteert-de-chale",
-      "title": "De Amsterdamse familie Stuy exploiteert de chalets en kramen op het Leidseplein en Rembran",
+      "id": "rss-amsterdam-foodie-best-chinese-restaurants-in-amsterdam-from-dim-s",
+      "title": "Best Chinese Restaurants in Amsterdam: from Dim Sum to Hotpot",
+      "venue": "Amsterdam Foodie",
+      "area": "",
+      "when": "This weekend",
+      "category": "eat",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "Featured this week by Amsterdam Foodie.",
+      "why": "In this week's Amsterdam Foodie",
+      "source": "Amsterdam Foodie",
+      "link": "https://www.amsterdamfoodie.nl/amsterdam-food-guide/best-chinese-restaurants-amsterdam/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": true,
+      "imageWhy": "event-page",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2023%2F08%2FChina-Sichuan-Restaurant-Amsterdam.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.550&fpy=0.625&output=jpg&default=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2023%2F08%2FChina-Sichuan-Restaurant-Amsterdam.jpg",
+      "imageFocal": [
+        0.55,
+        0.625
+      ],
+      "editorScore": 2,
+      "judgeScore": 2,
+      "firstSeen": "2026-11-16"
+    },
+    {
+      "id": "rss-het-parool-ps-claudia-de-breij-speelt-haar-vierde-oudejaarscon",
+      "title": "Claudia de Breij speelt haar vierde oudejaarsconference, en er zijn meer vrouwen die dat p",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -1897,7 +1800,7 @@
       "blurb": "Featured this week by Het Parool PS.",
       "why": "In this week's Het Parool PS",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/de-amsterdamse-familie-stuy-exploiteert-de-chalets-en-kramen-op-het-leidseplein-en-rembrandtplein-de-bar-verkoopt-het-best~b190a4d0/",
+      "link": "https://www.parool.nl/kunst-media/claudia-de-breij-speelt-haar-vierde-oudejaarsconference-en-er-zijn-meer-vrouwen-die-dat-prima-zouden-kunnen-dit-zijn-onze-vijf-favorieten~bf2407f8/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -1909,7 +1812,35 @@
       "imageWhy": "none",
       "editorScore": 2,
       "judgeScore": 2,
-      "firstSeen": "2026-12-28"
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "rss-het-parool-ps-dorenda-34-en-tom-35-wilden-een-koopwoning-in-no",
+      "title": "Dorenda (34) en Tom (35) wilden een koopwoning in Noord, maar moesten daarvoor een harde e",
+      "venue": "Het Parool PS",
+      "area": "",
+      "when": "This weekend",
+      "category": "out",
+      "freshness": "always",
+      "outdoor": false,
+      "kid": false,
+      "price": "",
+      "blurb": "Featured this week by Het Parool PS.",
+      "why": "In this week's Het Parool PS",
+      "source": "Het Parool PS",
+      "link": "https://www.parool.nl/amsterdam/dorenda-34-en-tom-35-wilden-een-koopwoning-in-noord-maar-moesten-daarvoor-een-harde-eis-laten-varen-dat-hadden-we-al-snel-door~b2c7aacfb/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "verify": true,
+      "imageWhy": "none",
+      "editorScore": 1,
+      "judgeScore": 1,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "rss-amsterdam-foodie-christmas-in-amsterdam-2026-festive-guide",
@@ -1975,34 +1906,6 @@
       "editorScore": 1,
       "judgeScore": 1,
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "rss-het-parool-ps-zoek-de-verschillen-overhoeksplein-in-1971-en-20",
-      "title": "Zoek de verschillen: Overhoeksplein in 1971 en 2026",
-      "venue": "Het Parool PS",
-      "area": "",
-      "when": "This weekend",
-      "category": "out",
-      "freshness": "always",
-      "outdoor": false,
-      "kid": false,
-      "price": "",
-      "blurb": "Featured this week by Het Parool PS.",
-      "why": "In this week's Het Parool PS",
-      "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/zoek-de-verschillen-overhoeksplein-in-1971-en-2026~b15971c0/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "verify": true,
-      "imageWhy": "none",
-      "editorScore": 1,
-      "judgeScore": 1,
-      "firstSeen": "2026-08-31"
     },
     {
       "id": "rss-subbacultcha-membership-fee-updates",
@@ -2084,10 +1987,10 @@
       ],
       "verify": true,
       "imageWhy": "event-page",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2022%2F06%2FHattie-Bs-Nashville.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2022%2F06%2FHattie-Bs-Nashville.jpg",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2022%2F06%2FNashville-restaurant-guide.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.750&output=jpg&default=https%3A%2F%2Fwww.amsterdamfoodie.nl%2Fwp-content%2Fuploads%2F2022%2F06%2FNashville-restaurant-guide.jpg",
       "imageFocal": [
         0.5,
-        0.5
+        0.75
       ],
       "editorScore": 1,
       "judgeScore": 1,
@@ -2127,8 +2030,8 @@
       "firstSeen": "2026-12-14"
     },
     {
-      "id": "rss-het-parool-ps-directeur-van-joodse-school-cheider-waar-dit-jaa",
-      "title": "Directeur van Joodse school Cheider, waar dit jaar een aanslag plaatsvond: ‘Er waren ook b",
+      "id": "rss-het-parool-ps-hair-en-make-upartist-evalotte-oosterop-45-werkt",
+      "title": "Hair- en make-upartist Evalotte Oosterop (45) werkte mee aan de gelauwerde oorlogsfilm Cow",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -2140,7 +2043,7 @@
       "blurb": "Featured this week by Het Parool PS.",
       "why": "In this week's Het Parool PS",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/directeur-van-joodse-school-cheider-waar-dit-jaar-een-aanslag-plaatsvond-er-waren-ook-buren-die-vonden-dat-we-weg-moesten-uit-deze-woonwijk~b84400f2/",
+      "link": "https://www.parool.nl/ps/hair-en-make-upartist-evalotte-oosterop-45-werkte-mee-aan-de-gelauwerde-oorlogsfilm-coward-ik-reis-de-wereld-rond-met-vijf-van-de-zwaarste-koffers~b418d697f/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -2152,7 +2055,7 @@
       "imageWhy": "none",
       "editorScore": 1,
       "judgeScore": 1,
-      "firstSeen": "2026-12-28"
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "web-scout-flight-golf",

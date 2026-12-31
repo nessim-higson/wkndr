@@ -1,44 +1,19 @@
 {
-  "generatedAt": "2026-12-28T20:50:04.964Z",
-  "count": 12,
+  "generatedAt": "2026-12-31T17:55:58.358Z",
+  "count": 13,
   "candidates": [
     {
-      "id": "web-iams-muiderslot-winter-castle",
-      "title": "Muiderslot Winter Castle",
-      "venue": "Amsterdam Castle Muiderslot",
-      "area": "Muiden",
-      "when": "Until Mon 11 Jan",
-      "category": "out",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ad1f98972df72cba022bb2f%2FWinterkasteel_avond.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fapp.thefeedfactory.nl%2Fapi%2Fassets%2F6ad1f98972df72cba022bb2f%2FWinterkasteel_avond.webp",
-      "imageWhy": "organiser",
-      "blurb": "Castle by candlelight On two winter evenings, the Muiderslot opens its doors after closing time. Candles illuminate the historic halls and music creates a warm atmosphere.",
-      "source": "I amsterdam · Your Little Black Book · Maps",
-      "link": "https://www.iamsterdam.com/en/whats-on/calendar/festivals/events/muiderslot-winter-castle",
-      "buzz": 3,
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "ticketed",
-      "why": "On I amsterdam",
-      "editorScore": 5
-    },
-    {
-      "id": "web-lbb-tips-8-to-a-social-sauna-with-a-friend",
-      "title": "8 To a social sauna with a friend",
+      "id": "web-lbb-tips-2-saturday-to-the-alf-evening-market-at-amstel1",
+      "title": "2 Saturday to the ALF Evening Market at Amstel1",
       "venue": "",
       "area": "",
-      "when": "This weekend",
-      "category": "out",
-      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fsocial-saunas-amsterdam-badhus.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.750&fpy=0.525&output=jpg&default=https%3A%2F%2Fwww.yourlittleblackbook.me%2Fwp-content%2Fuploads%2F2026%2F11%2Fsocial-saunas-amsterdam-badhus.jpg",
+      "when": "Sat 2 Jan",
+      "category": "market",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Famstel1.nl%2Fwp-content%2Fuploads%2F2026%2F12%2F20260612_1454_TheFoodLineUp_Testmarkt_%25C2%25A9JelleDraper_DSC_7374-scaled.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.600&fpy=0.700&output=jpg&default=https%3A%2F%2Famstel1.nl%2Fwp-content%2Fuploads%2F2026%2F12%2F20260612_1454_TheFoodLineUp_Testmarkt_%25C2%25A9JelleDraper_DSC_7374-scaled.jpg",
       "imageWhy": "event-page",
-      "blurb": "If you have barely spoken to each other around the holidays, I would plan a sauna visit where you can also catch up. Our shortlist includes Warm Hearts, De Yska",
+      "blurb": "Start your walk past the light art on Saturday at the Stopera. Under the glass roof of the Lichtstraat, The Food Line-up serves street food and there are stalls",
       "source": "Your Little Black Book",
-      "link": "https://www.yourlittleblackbook.me/en/social-saunas-amsterdam/",
+      "link": "https://amstel1.nl/agenda/avondmarkt-1-januari/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -49,19 +24,20 @@
       "kid": false,
       "price": "",
       "why": "One of LBB's weekend tips",
-      "editorScore": 4
+      "editorScore": 5
     },
     {
-      "id": "web-lbb-thuishaven-de-nieuwjaarsdans",
-      "title": "Thuishaven: De Nieuwjaarsdans",
-      "venue": "Thuishaven",
-      "area": "Amsterdam",
-      "when": "Fri 1 Jan · 14:00–23:00",
+      "id": "web-guide-iams-new-year-concerts-at-the-concertgebouw",
+      "title": "New Year concerts at the Concertgebouw",
+      "venue": "",
+      "area": "",
+      "when": "This weekend",
       "category": "live",
-      "imageWhy": "none",
-      "blurb": "Hard house and trance festival with Tjade and international DJs spinning in the distinctive festival setting.",
-      "source": "Your Little Black Book",
-      "link": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmedia.iamsterdam.com%2F5jwtyze5fov1%2Fw_1800%2Fconcertgebouw-interior-overview-hans-samsom-redactioneel.webp&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.525&output=jpg&default=https%3A%2F%2Fmedia.iamsterdam.com%2F5jwtyze5fov1%2Fw_1800%2Fconcertgebouw-interior-overview-hans-samsom-redactioneel.webp",
+      "imageWhy": "organiser",
+      "blurb": "On the first day of the year, the Nederlands Blazers Ensemble will take over the Concertgebouw stage for a midday New Year concert. For those who would rather s",
+      "source": "I amsterdam",
+      "link": "https://www.concertgebouw.nl/concerten/46174443-nieuwjaarsconcert-2027---nederlands-blazers-ensemble",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -72,9 +48,83 @@
       "freshness": "weekend",
       "outdoor": false,
       "kid": false,
-      "price": "Varies",
-      "why": "All-day dance celebration with top electronic DJs",
-      "editorScore": 5
+      "price": "",
+      "why": "In I amsterdam's weekend guide",
+      "editorScore": 2
+    },
+    {
+      "id": "web-amuse-amstel1-night-market",
+      "title": "Amstel1 Night Market",
+      "venue": "Amstel1 (City Hall ground floor)",
+      "area": "Centrum",
+      "when": "Sat 2 Jan · 12:00–21:00",
+      "category": "eat",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fdt4dtwzgagl0bwb3.public.blob.vercel-storage.com%2Fuploads%2F2026%2F12%2Fube-trend-paarse-yam-matcha-cafes-mxyhksb0.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fdt4dtwzgagl0bwb3.public.blob.vercel-storage.com%2Fuploads%2F2026%2F12%2Fube-trend-paarse-yam-matcha-cafes-mxyhksb0.jpg",
+      "imageWhy": "event-page",
+      "blurb": "Free indoor street-food market in Amsterdam's former city hall with permanent coffee, wine and ice cream bars.",
+      "source": "AMUSE",
+      "link": "https://amuse-media.com/en/produce/amsterdam-night-market-city-hall-amstel1",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "free entry",
+      "why": "Free, indoor, Saturday only",
+      "editorScore": 6
+    },
+    {
+      "id": "llm-kidsproof-kerstvakantie-in-artis",
+      "title": "Kerstvakantie in ARTIS",
+      "venue": "ARTIS Amsterdam Royal Zoo",
+      "area": "Amsterdam",
+      "when": "ongoing",
+      "category": "out",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F51190815707_0c5bcf535a_b.jpg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.550&output=jpg&default=https%3A%2F%2Flive.staticflickr.com%2F65535%2F51190815707_0c5bcf535a_b.jpg",
+      "imageWhy": "venue",
+      "blurb": "Winter holiday activities at ARTIS Zoo themed around 'Darkness'—festive seasonal fun with animals and interactive experiences.",
+      "source": "Kidsproof",
+      "link": "https://www.kidsproof.nl/amsterdam",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL"
+      ],
+      "freshness": "always",
+      "outdoor": true,
+      "kid": true,
+      "price": "ticketed",
+      "why": "Holiday-themed zoo activities for families"
+    },
+    {
+      "id": "web-scout-marocaine",
+      "title": "Marocaine",
+      "venue": "Marocaine (former 't Stuivertje)",
+      "area": "Hazenstraat, Jordaan",
+      "when": "Now open · dinner",
+      "category": "eat",
+      "image": "https://images.weserv.nl/?url=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg&w=800&h=1200&fit=cover&a=focal&fpx=0.500&fpy=0.500&output=jpg&default=https%3A%2F%2Fmarocaine.nl%2Fwp-content%2Fuploads%2F2026%2F01%2FWhatsApp-Image-2026-01-26-at-15.01.49-1024x768.jpeg",
+      "imageWhy": "organiser",
+      "blurb": "Chef Rachid El Mouhandiz, who scored a 9- in Het Parool, turns his Jordaan spot into a full ode to Moroccan cooking.",
+      "source": "Fresh find",
+      "link": "https://marocaine.nl/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "freshness": "new",
+      "outdoor": false,
+      "kid": false,
+      "price": "€€",
+      "why": "Parool-9 chef goes full Moroccan"
     },
     {
       "id": "web-lbb-tips-10-go-ice-skating-in-amsterdam",
@@ -97,7 +147,7 @@
       "kid": false,
       "price": "",
       "why": "One of LBB's weekend tips",
-      "editorScore": 4
+      "editorScore": 2
     },
     {
       "id": "web-lbb-tips-7-world-christmas-circus",
@@ -120,7 +170,32 @@
       "kid": true,
       "price": "",
       "why": "One of LBB's weekend tips",
-      "editorScore": 5
+      "editorScore": 4
+    },
+    {
+      "id": "web-lbb-de-thuishaven-nieuwjaarsdans",
+      "title": "De Thuishaven Nieuwjaarsdans",
+      "venue": "Thuishaven",
+      "area": "Amsterdam East",
+      "when": "Fri 1 Jan · 14:00–23:00",
+      "category": "live",
+      "imageWhy": "none",
+      "blurb": "Hard house and trance festival setting with Tjade and electronic music stars all day.",
+      "source": "Your Little Black Book",
+      "link": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
+      "weatherFit": [
+        "HOT",
+        "WARM",
+        "COOL",
+        "COLD_WET",
+        "VOLATILE"
+      ],
+      "freshness": "weekend",
+      "outdoor": false,
+      "kid": false,
+      "price": "varies",
+      "why": "Daytime dance party to celebrate New Year's",
+      "editorScore": 2
     },
     {
       "id": "web-lbb-tips-2-festifest-on-new-year-s-day-at-noorderlicht",
@@ -143,30 +218,7 @@
       "kid": false,
       "price": "",
       "why": "One of LBB's weekend tips",
-      "editorScore": 4
-    },
-    {
-      "id": "web-lbb-tips-2-saturday-to-the-alf-evening-market-at-amstel1",
-      "title": "2 Saturday to the ALF Evening Market at Amstel1",
-      "venue": "",
-      "area": "",
-      "when": "Sat 2 Jan",
-      "category": "market",
-      "imageWhy": "none",
-      "blurb": "Start your walk past the light art on Saturday at the Stopera. Under the glass roof of the Lichtstraat, The Food Line-up serves street food and there are stalls",
-      "source": "Your Little Black Book",
-      "link": "https://amstel1.nl/agenda/avondmarkt-1-januari/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL"
-      ],
-      "freshness": "weekend",
-      "outdoor": true,
-      "kid": false,
-      "price": "",
-      "why": "One of LBB's weekend tips",
-      "editorScore": 6
+      "editorScore": 2
     },
     {
       "id": "web-lbb-tips-3-the-thuishaven-new-year-s-dance-with-tjade-fri",
@@ -189,7 +241,7 @@
       "kid": false,
       "price": "",
       "why": "One of LBB's weekend tips",
-      "editorScore": 5
+      "editorScore": 2
     },
     {
       "id": "web-lbb-tips-6-new-year-s-dive-in-the-sloterplas-and-warming-",
@@ -212,11 +264,11 @@
       "kid": false,
       "price": "free",
       "why": "One of LBB's weekend tips",
-      "editorScore": 7
+      "editorScore": 6
     },
     {
-      "id": "rss-het-parool-ps-een-virtuoze-vioolmiddag-uit-de-tijd-van-frederi",
-      "title": "Een virtuoze vioolmiddag uit de tijd van Frederik de Grote",
+      "id": "rss-het-parool-ps-musical-de-kleine-prins-leert-ons-om-niet-met-on",
+      "title": "Musical De Kleine Prins leert ons om niet met onze ogen, maar met ons hart te kijken",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -224,7 +276,7 @@
       "imageWhy": "none",
       "blurb": "Featured this week by Het Parool PS.",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/een-virtuoze-vioolmiddag-uit-de-tijd-van-frederik-de-grote~bc7f307f/",
+      "link": "https://www.parool.nl/kunst-media/musical-de-kleine-prins-leert-ons-om-niet-met-onze-ogen-maar-met-ons-hart-te-kijken~b1b82f23/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -239,8 +291,8 @@
       "why": "In this week's Het Parool PS"
     },
     {
-      "id": "rss-het-parool-ps-foto-s-maria-austria-instituut-tonen-de-nederlan",
-      "title": "Foto’s Maria Austria Instituut tonen de Nederlandse wederopbouw in volle glorie",
+      "id": "rss-het-parool-ps-traditionele-herenkapper-alpha-coiffures-knipt-a",
+      "title": "Traditionele herenkapper Alpha Coiffures knipt al 80 jaar alleen mannen: ‘Het was vroeger ",
       "venue": "Het Parool PS",
       "area": "",
       "when": "This weekend",
@@ -248,7 +300,7 @@
       "imageWhy": "none",
       "blurb": "Featured this week by Het Parool PS.",
       "source": "Het Parool PS",
-      "link": "https://www.parool.nl/ps/foto-s-maria-austria-instituut-tonen-de-nederlandse-wederopbouw-in-volle-glorie~beb097b2/",
+      "link": "https://www.parool.nl/ps/traditionele-herenkapper-alpha-coiffures-knipt-al-80-jaar-alleen-mannen-het-was-vroeger-groezeliger-maar-er-is-verder-weinig-veranderd~b0bc0e64/",
       "weatherFit": [
         "HOT",
         "WARM",
@@ -261,30 +313,6 @@
       "kid": false,
       "price": "",
       "why": "In this week's Het Parool PS"
-    },
-    {
-      "id": "web-scout-de-poldervogel",
-      "title": "De Poldervogel",
-      "venue": "De Poldervogel",
-      "area": "Watergraafsmeer, Oost",
-      "when": "Just opened · dinner",
-      "category": "eat",
-      "imageWhy": "none",
-      "blurb": "Alumni of De Kas and Vuurtoreneiland open a seasonal neighborhood restaurant — refined comfort food, sharing plates, zero fuss.",
-      "source": "Fresh find",
-      "link": "https://www.restaurantdepoldervogel.nl/",
-      "weatherFit": [
-        "HOT",
-        "WARM",
-        "COOL",
-        "COLD_WET",
-        "VOLATILE"
-      ],
-      "freshness": "new",
-      "outdoor": false,
-      "kid": false,
-      "price": "€€",
-      "why": "De Kas pedigree, buurt prices"
     }
   ]
 }
